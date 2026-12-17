@@ -605,7 +605,7 @@ function openText(id){ V.text = id; V.sub = "read"; EP = textById(id); READ.last
 function vEpisode(){
   const t = EP;
   let h = `<button class="back" data-act="closeText">‹ Все тексты</button>
-  <div class="seg"><button data-act="sub" data-v="read" class="${V.sub === "read" ? "on" : ""}">📖 Текст</button><button data-act="sub" data-v="ex" class="${V.sub === "ex" ? "on" : ""}">✏️ Задания</button><button data-act="sub" data-v="voc" class="${V.sub === "voc" ? "on" : ""}">🌼 Слова</button></div>`;
+  <div class="seg"><button data-act="sub" data-v="read" class="${V.sub === "read" ? "on" : ""}">📖 Текст</button>${t.noex ? "" : `<button data-act="sub" data-v="ex" class="${V.sub === "ex" ? "on" : ""}">✏️ Задания</button>`}<button data-act="sub" data-v="voc" class="${V.sub === "voc" ? "on" : ""}">🌼 Слова</button></div>`;
   const pv = sibling(t, -1), nx = sibling(t, 1);
   h += `<div class="titlebox"><div class="ser">${esc(t.series)}</div><div class="tt">${esc(t.title)}</div></div>`;
   if (pv || nx) h += `<div class="chnav">${pv ? `<button class="btn sm ghost" data-act="open" data-id="${pv.id}">‹ Folge ${pv.num}</button>` : "<span></span>"}${nx ? `<button class="btn sm ghost" data-act="open" data-id="${nx.id}">Folge ${nx.num} ›</button>` : "<span></span>"}</div>`;
@@ -692,6 +692,7 @@ function findInText(q){
 function gapify(q){ return esc(q).replace(/_{3,}/g, '<span class="gap"></span>'); }
 function exHTML(t){
   const done = READ.done[t.id] || {};
+  if (t.noex) return `<div class="card" style="text-align:center;margin-top:14px"><div style="font-size:2rem">📖</div><p>В этой истории упражнений нет — только чтение.</p><button class="btn ghost" data-act="sub" data-v="read">📖 К тексту</button></div>`;
   if (!(t.ex || []).length) return `<div class="card" style="text-align:center;margin-top:14px"><div style="font-size:2rem">🌱</div><p>Упражнения к этому выпуску ещё не готовы — появятся в одном из следующих обновлений.</p><p class="small muted">А пока можно читать текст и собирать слова 🌼</p><button class="btn ghost" data-act="sub" data-v="read">📖 К тексту</button></div>`;
   let h = `<p class="small muted" style="text-align:center">Тапни по заданию, чтобы увидеть ответ. 💗 — отметить упражнение сделанным.</p>`;
   (t.ex || []).forEach((ex, ei) => {

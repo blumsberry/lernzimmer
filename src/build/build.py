@@ -96,6 +96,7 @@ def main():
     for spec in TEXTS:
         t = parse_text(D(spec['file']))
         t['id'] = spec['id']; t['num'] = spec['num']
+        if spec.get('noex'): t['noex'] = True  # серия без упражнений: вкладка «Задания» скрыта
         if spec.get('ex'):
             t['ex'], t['words'] = parse_ex(D(spec['ex']))
         texts.append(t)

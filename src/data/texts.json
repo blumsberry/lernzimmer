@@ -80,5 +80,11 @@
   "id": "tuer12",
   "file": "tuer12.txt",
   "num": 12
+ },
+ {
+  "id": "schnee01",
+  "file": "schnee01.txt",
+  "num": 1,
+  "noex": true
  }
 ]

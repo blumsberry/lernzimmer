@@ -39,7 +39,9 @@ for t in data['texts']:
         ex.append('## W. ' + w['t']); ex += ['- ' + a + ' — ' + b for a, b in w['items']]; ex.append('')
     exf = 'ex_' + t['id'] + '.txt'
     open(D(exf), 'w', encoding='utf-8').write('\n'.join(ex))
-    manifest.append(dict(id=t['id'], file=t['id'] + '.txt', ex=exf, num=t['num']))
+    m = dict(id=t['id'], file=t['id'] + '.txt', ex=exf, num=t['num'])
+    if t.get('noex'): m['noex'] = True; m.pop('ex')
+    manifest.append(m)
 json.dump(manifest, open(D('texts.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 forms = {}
 for f, i in data['gloss']['f'].items(): forms.setdefault(i, []).append(f)
