@@ -18,6 +18,48 @@
   "num": 3
  },
  {
+  "id": "dach04",
+  "file": "dach04.txt",
+  "ex": "ex08.txt",
+  "num": 4
+ },
+ {
+  "id": "dach05",
+  "file": "dach05.txt",
+  "ex": "ex09.txt",
+  "num": 5
+ },
+ {
+  "id": "dach06",
+  "file": "dach06.txt",
+  "ex": "ex10.txt",
+  "num": 6
+ },
+ {
+  "id": "dach07",
+  "file": "dach07.txt",
+  "ex": "ex11.txt",
+  "num": 7
+ },
+ {
+  "id": "dach08",
+  "file": "dach08.txt",
+  "ex": "ex12.txt",
+  "num": 8
+ },
+ {
+  "id": "dach09",
+  "file": "dach09.txt",
+  "ex": "ex13.txt",
+  "num": 9
+ },
+ {
+  "id": "dach10",
+  "file": "dach10.txt",
+  "ex": "ex14.txt",
+  "num": 10
+ },
+ {
   "id": "tuer01",
   "file": "tuer01.txt",
   "ex": "ex04.txt",
