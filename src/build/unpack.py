@@ -16,14 +16,25 @@ D = lambda f: os.path.join(root, 'data', f)
 manifest = []
 for t in data['texts']:
     lines = [f"@ {t['series']} | {t['title']}"]
-    for sc in t['scenes']:
-        lines += ['', f"# {sc['h']}"]
+    def emit(paras):
         first = True
-        for para in sc['paras']:
+        for para in paras:
             if not first: lines.append('')
             first = False
+            if isinstance(para, dict):  # интерактивный выбор
+                c = t['choices'][para['c']]
+                lines += [('?! ' if c['final'] else '?? ') + c['q'], '?= ' + c.get('qru', '')]
+                lines += [f"-> {o['k']} | {o['de']} | {o['ru']}" for o in c['opts']]
+                if any(o['paras'] for o in c['opts']):
+                    for o in c['opts']:
+                        lines += ['', ':: ' + o['k']]; emit(o['paras'])
+                    lines += ['', '::']
+                continue
             for i in para:
                 s = t['sents'][i]; lines += [s['de'], '= ' + s['ru']] + [f'+ {a} = {b}' for a, b in s.get('ph', [])]
+    for sc in t['scenes']:
+        lines += ['', f"# {sc['h']}"]
+        emit(sc['paras'])
     open(D(t['id'] + '.txt'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     ex = []
     for e in t.get('ex', []):

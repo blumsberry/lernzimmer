@@ -1,7 +1,8 @@
 # Lernzimmer
 
-Приложение для немецкого: тексты с переводом по тапу, задания, тренажёры.
+Приложение для немецкого: тексты с переводом по тапу, задания, тренажёры, интерактивные истории.
 
 Открыть: https://blumsberry.github.io/lernzimmer/
 
-Исходники для сборки — в папке src/ (скопировать в /home/claude/app/, затем build/build.py и build/deploy.py).
+Исходники — в src/. Рабочая папка: `cp -r src/* /home/claude/app/` и `git rev-parse HEAD > /home/claude/app/.base`;
+выкладка только через `python3 /home/claude/app/build/deploy.py "сообщение"` — он сам подтягивает чужие изменения.

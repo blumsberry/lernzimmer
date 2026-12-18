@@ -383,6 +383,12 @@ Ich esse übrigens um acht zu Abend, und ich mag keinen Koriander.“
 = Ужинаю я, кстати, в восемь, и кинзу не люблю.
 + esse … zu Abend = ужинаю (zu Abend essen)
 
+?? Was antworte ich?
+?= Что мне ответить?
+-> a | „Ich kündige.“ | «Я увольняюсь».
+-> b | „Kein Problem. Heute Abend gibt es Koriander.“ | «Без проблем. Сегодня на ужин будет кинза».
+
+:: a
 „Ich kündige“, sagte ich.
 = — Я увольняюсь, — сказала я.
 
@@ -390,6 +396,31 @@ Ich esse übrigens um acht zu Abend, und ich mag keinen Koriander.“
 = — Пожалуйста.
 Unten im Tal, morgen früh, schriftlich.“
 = Внизу в долине, завтра утром, в письменном виде.
+
+:: b
+„Kein Problem“, sagte ich so freundlich, wie ich konnte.
+= — Без проблем, — сказала я как можно приветливее.
+„Dann gibt es heute Abend Koriandersuppe, Korianderbraten und zum Nachtisch Korianderpudding.“
+= — Тогда сегодня вечером будет суп с кинзой, жаркое с кинзой, а на десерт пудинг с кинзой.
+
+„Korianderpudding gibt es nicht.“
+= — Пудинга с кинзой не бывает.
+
+„Für dich erfinde ich ihn.“
+= — Ради тебя я его изобрету.
++ erfinde = изобрету (erfinden)
+
+Resi kicherte vorn am Steuer, und Jonas sah mich so lange an, dass ich als Erste wegschauen musste.
+= Рези хихикнула впереди за рулём, а Йонас смотрел на меня так долго, что я первой отвела взгляд.
++ sah … an = смотрел на (ansehen)
+„Dann esse ich eben nichts“, sagte er.
+= — Значит, я просто ничего не буду есть, — сказал он.
+„Ich habe schon Schlimmeres überlebt.“
+= — Я переживал и не такое.
++ Schlimmeres = худшее
+
+::
+
 Er lehnte sich zurück und sah wieder aus dem Fenster, aber ich sah, wie sich ein kleiner Muskel an seinem Kiefer bewegte.
 = Он откинулся назад и снова стал смотреть в окно, но я видела, как у него на скуле дёрнулась маленькая мышца.
 + lehnte sich zurück = откинулся назад (sich zurücklehnen)
@@ -524,6 +555,12 @@ Nach zehn Metern blieb ich stehen, um Luft zu holen.
 „Gib her“, sagte Jonas.
 = — Давай сюда, — сказал Йонас.
 
+?? Gebe ich ihm den Koffer?
+?= Отдать ему чемодан?
+-> a | „Nein, danke.“ | «Нет, спасибо».
+-> b | Ich gebe ihm den Koffer. | Я отдаю ему чемодан.
+
+:: a
 „Nein, danke.“
 = — Нет, спасибо.
 
@@ -540,6 +577,34 @@ Statt einer Antwort nahm er mir den Koffer aus der Hand, hob ihn hoch und trug i
 = Вместо ответа он взял у меня из рук чемодан, поднял его и понёс за ручку, ни разу даже не поморщившись.
 + statt einer Antwort = вместо ответа
 + das Gesicht verzog = поморщился (das Gesicht verziehen)
+
+:: b
+Ich sah auf den Koffer, auf den kleinen Schneeberg vor seinen Rädern und dann auf Jonas, und dann schob ich ihm den Griff in die Hand.
+= Я посмотрела на чемодан, на маленький сугроб перед его колёсиками, потом на Йонаса — и сунула ему ручку в ладонь.
+„Bitte schön“, sagte ich.
+= — Пожалуйста, — сказала я.
+„Aber du trägst ihn bis ganz oben, auch wenn er dir zu schwer wird.“
+= — Но ты несёшь его до самого верха, даже если он окажется тебе не по силам.
+
+Jonas sah mich überrascht an.
+= Йонас удивлённо посмотрел на меня.
++ sah … an = посмотрел на (ansehen)
+„Im Sommer hast du dir nie helfen lassen, Ida.“
+= — Летом ты никогда не позволяла тебе помогать, Ида.
++ helfen lassen = позволяла помогать (sich helfen lassen)
+
+„Anna“, sagte ich.
+= — Анна, — сказала я.
+„Und Anna ist nicht dumm.“
+= — А Анна не дура.
+
+Er hob den Koffer hoch und trug ihn am Griff, ohne dass er dabei auch nur einmal das Gesicht verzog.
+= Он поднял чемодан и понёс его за ручку, ни разу даже не поморщившись.
++ hob … hoch = поднял (hochheben)
++ das Gesicht verzog = поморщился (das Gesicht verziehen)
+
+::
+
 Seine eigene Reisetasche hatte er schon über die Schulter gehängt.
 = Свою дорожную сумку он уже повесил на плечо.
 „Was ist da drin?“, fragte er nach ein paar Schritten.
@@ -1052,6 +1117,13 @@ Zwei Minuten später tat es weh.
 Es fing in den Fingerspitzen an, ein Kribbeln, dann ein Brennen, und dann hatte ich das Gefühl, dass jemand mit tausend kleinen Nadeln in meine Hand stach.
 = Началось с кончиков пальцев — покалывание, потом жжение, а потом мне показалось, что кто-то колет мою руку тысячей маленьких иголок.
 + fing … an = началось (anfangen)
+
+?? Was mache ich?
+?= Что я делаю?
+-> a | Ich halte mich an irgendetwas fest. | Я хватаюсь за что-нибудь.
+-> b | Ich ziehe die Hand aus dem Wasser. | Я выдёргиваю руку из воды.
+
+:: a
 Ich biss die Zähne zusammen und griff mit der linken Hand nach dem Erstbesten, was ich finden konnte.
 = Я стиснула зубы и схватилась левой рукой за первое, что попалось.
 + biss die Zähne zusammen = стиснула зубы (die Zähne zusammenbeißen)
@@ -1061,6 +1133,29 @@ Er zog es nicht weg.
 = Он его не отнял.
 Stattdessen schob er seine eigene Hand neben meine ins Wasser und legte seine großen Finger um meine kleinen, ganz vorsichtig, bis meine Hand in seiner verschwand.
 = Вместо этого он опустил свою руку в воду рядом с моей и очень осторожно обхватил мои маленькие пальцы своими большими, пока моя рука не исчезла в его ладони.
+
+:: b
+Ich riss die Hand aus der Schüssel, und das Wasser spritzte über den Tisch und auf Severins Pullover.
+= Я выдернула руку из миски, и вода плеснула на стол и на свитер Северина.
+„Jetzt ist es viel schlimmer als vorher“, beschwerte ich mich.
+= — Теперь стало гораздо хуже, чем было, — пожаловалась я.
++ beschwerte mich = пожаловалась (sich beschweren)
+
+„Ich weiß.
+= — Знаю.
+Das heißt, dass deine Finger wieder leben.“
+= Это значит, что твои пальцы оживают.
+
+Severin wischte sich nicht einmal das Wasser vom Pullover.
+= Северин даже не стал стирать воду со свитера.
+Er nahm meine Hand am Handgelenk, ruhig und ohne zu fragen, legte sie zurück in die Schüssel und schob dann seine eigene Hand neben meine ins Wasser, bis seine großen Finger meine kleinen umschlossen und meine Hand in seiner verschwand.
+= Он взял мою руку за запястье — спокойно, ни о чём не спрашивая, — опустил её обратно в миску, а потом опустил в воду и свою руку, пока его большие пальцы не обхватили мои маленькие и моя рука не исчезла в его ладони.
++ umschlossen = обхватили (umschließen)
+„So bleibt sie drin“, sagte er.
+= — Так она останется в воде, — сказал он.
+
+::
+
 Seine Haut war rau, und sein Daumen strich langsam über meine Knöchel, hin und her, so lange, bis das Brennen nachließ.
 = Кожа у него была шершавая, и большой палец медленно гладил мои костяшки, туда-сюда, пока жжение не утихло.
 + nachließ = ослабло, утихло (nachlassen)
@@ -1196,6 +1291,33 @@ Jetzt saß ich in einem Haus, das S. gehörte, und unten wartete ein anderer Man
 = Теперь я сидела в доме, который принадлежал S., а внизу другой мужчина ждал, что я приготовлю ему ужин, потому что считал, что заплатил мне.
 Ich drehte den Umschlag in den Händen und überlegte, ob ich ihn jetzt öffnen sollte, hier, wo es niemand sehen konnte.
 = Я вертела конверт в руках и думала, не открыть ли его сейчас, здесь, где никто не видит.
+
+?? Öffne ich den Brief?
+?= Открыть письмо?
+-> a | Nein, noch nicht. | Нет, пока нет.
+-> b | Ja, jetzt. | Да, сейчас.
+
+:: a
+Ich legte den Umschlag auf meine Knie und strich ihn glatt, einmal und noch einmal, und öffnete ihn nicht.
+= Я положила конверт на колени и разгладила его — раз, другой — и не открыла.
++ strich … glatt = разгладила (glattstreichen)
+Ein Brief, den man nicht liest, kann einem auch nicht wehtun, das hatte ich mir im Oktober gesagt, und bis heute hatte es funktioniert.
+= Письмо, которое не читаешь, не может причинить боль — так я сказала себе в октябре, и до сегодняшнего дня это работало.
++ wehtun = причинить боль
+
+:: b
+Ich schob den Daumen unter die Klappe des Umschlags.
+= Я просунула большой палец под клапан конверта.
+Das alte Papier gab sofort nach und riss mit einem leisen Geräusch ein Stück auf, und darunter sah ich die Ecke eines gefalteten Blattes mit denselben großen, ungeduldigen Buchstaben.
+= Старая бумага сразу поддалась и с тихим шорохом надорвалась, и под ней я увидела уголок сложенного листка с теми же крупными нетерпеливыми буквами.
++ gab nach = поддалась (nachgeben)
++ riss auf = надорвалась (aufreißen)
+Ich zählte bis drei, damit meine Hände nicht mehr zitterten, und zog das Blatt ein kleines Stück heraus.
+= Я сосчитала до трёх, чтобы руки перестали дрожать, и чуть-чуть вытянула листок.
++ zog … heraus = вытянула (herausziehen)
+
+::
+
 In diesem Moment hob Knödel den Kopf.
 = В этот момент Кнёдель поднял голову.
 Er stand auf, ging zur Tür und knurrte, ganz tief und leise, und das Fell auf seinem Rücken stellte sich auf.
@@ -1226,3 +1348,9 @@ Ich hielt mich am Geländer fest.
 Es gab nur einen Menschen auf der Welt, der mitten in einem Schneesturm „krass“ sagte, und dieser Mensch hatte im Sommer im Regen am Pool verlangt, dass ich ihn küsse, weil er sonst angeblich aufhören würde zu atmen.
 = На свете был только один человек, который посреди снежной бури говорил «офигеть», и этот человек летом под дождём у бассейна потребовал, чтобы я его поцеловала, потому что иначе он, видите ли, перестанет дышать.
 + angeblich = якобы
+
+?! Was mache ich jetzt?
+?= Что мне теперь делать?
+-> a | Ich laufe die Treppe hinunter zu Nico. | Я сбегаю по лестнице к Нико.
+-> b | Ich gehe zurück in mein Zimmer und schließe die Tür ab. | Я возвращаюсь в свою комнату и запираю дверь.
+-> c | Ich bleibe oben an der Treppe stehen und sage kein Wort. | Я остаюсь стоять наверху у лестницы и молчу.

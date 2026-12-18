@@ -19,17 +19,39 @@ TEXTS = json.load(open(D('texts.json'), encoding='utf-8'))
 
 
 def parse_text(path):
-    t = dict(title='', series='', scenes=[], sents=[])
-    scene = None; para = None
+    """Текст главы. Интерактивные выборы:
+    ?? Вопрос (DE)          — мелкий выбор внутри главы, ветки потом сходятся
+    ?! Вопрос (DE)          — сюжетный выбор в конце главы (по нему пишется следующая глава)
+    ?= Перевод вопроса
+    -> a | Вариант DE | Вариант RU
+    :: a                    — начало ветки a (обычные предложения с = и +)
+    ::                      — конец веток, дальше общий текст
+    """
+    t = dict(title='', series='', scenes=[], sents=[], choices=[])
+    scene = None; para = None; dest = None; ch = None
     for raw in open(path, encoding='utf-8'):
         line = raw.rstrip('\n')
         if line.startswith('@ '):
             ser, title = [x.strip() for x in line[2:].split('|', 1)]
             t['series'], t['title'] = ser, title
         elif line.startswith('# '):
-            scene = dict(h=line[2:].strip(), paras=[]); t['scenes'].append(scene); para = None
+            scene = dict(h=line[2:].strip(), paras=[]); t['scenes'].append(scene); para = None; dest = scene['paras']; ch = None
         elif not line.strip():
             para = None
+        elif line.startswith('?? ') or line.startswith('?! '):
+            ch = dict(id='c%d' % (len(t['choices']) + 1), q=line[3:].strip(), final=line.startswith('?!'), opts=[])
+            t['choices'].append(ch); scene['paras'].append({'c': len(t['choices']) - 1}); para = None; dest = scene['paras']
+        elif line.startswith('?= '):
+            ch['qru'] = line[3:].strip()
+        elif line.startswith('-> '):
+            k, de, ru = [x.strip() for x in line[3:].split('|')]
+            ch['opts'].append(dict(k=k, de=de, ru=ru, paras=[]))
+        elif line.strip() == '::':
+            dest = scene['paras']; para = None; ch = None
+        elif line.startswith(':: '):
+            k = line[3:].strip(); o = [o for o in ch['opts'] if o['k'] == k]
+            assert o, ('unknown branch', k, path)
+            dest = o[0]['paras']; para = None
         elif line.startswith('= '):
             t['sents'][-1]['ru'] = line[2:].strip()
         elif line.startswith('+ '):
@@ -38,11 +60,14 @@ def parse_text(path):
             t['sents'][-1].setdefault('ph', []).append([de.strip(), ru.strip()])
         else:
             if para is None:
-                para = []; scene['paras'].append(para)
+                para = []; dest.append(para)
             para.append(len(t['sents']))
             t['sents'].append(dict(de=line.strip()))
     for s in t['sents']:
         assert 'ru' in s, s
+    for c in t['choices']:
+        assert len(c['opts']) >= 2 and 'qru' in c, c
+    if not t['choices']: del t['choices']
     return t
 
 

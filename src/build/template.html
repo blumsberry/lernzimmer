@@ -84,6 +84,14 @@ h3{font-size:1rem;font-weight:800;margin:0 0 6px}
 .reader .w{border-radius:5px;padding:0 1px;margin:0 -1px}
 .reader .w.on{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
 .reader .hint{font-size:.85rem;color:var(--muted);text-align:center;margin:8px 0 4px}
+.choice{background:var(--card);border:2px dashed var(--accent2);border-radius:18px;padding:12px 14px;margin:18px 0;font-size:1rem;line-height:1.45}
+.choice .cq{font-weight:800;color:var(--accent);margin-bottom:6px}
+.choice .copt{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 13px;border-radius:14px;background:var(--soft);border:none;font:inherit;font-weight:700;color:var(--ink)}
+.choice .copt:active{transform:scale(.98)}
+.choice details{margin-top:6px;font-size:.88rem;color:var(--muted)} .choice summary{cursor:pointer}
+.choice .code{font-weight:800;padding:9px;background:var(--soft);border-radius:12px;text-align:center;margin:8px 0;user-select:all}
+.chosen{display:flex;align-items:center;gap:8px;margin:12px 0;font-weight:700;color:var(--muted);font-size:.92rem}
+.chosen span{flex:1} .chosen button{background:none;border:none;color:var(--muted);font-size:1.05rem;padding:4px 8px}
 .titlebox{text-align:center;margin:10px 0 4px}
 .chnav{display:flex;justify-content:space-between;margin:6px 0 2px}
 .titlebox .ser{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -622,15 +630,47 @@ function sentHTML(s, i){
 }
 function readerHTML(t){
   let h = `<div class="reader" id="reader">`;
+  const st = chState(t);
   for (const sc of t.scenes){
     h += `<h3 class="scene">${esc(sc.h)}</h3>`;
-    for (const p of sc.paras) h += `<p>${p.map(i => sentHTML(t.sents[i], i)).join(" ")}</p>`;
+    const r = parasHTML(t, sc.paras, st); h += r.h;
+    if (r.stop) return h + `</div>`;
   }
   const nx = sibling(t, 1);
   h += `<p class="hint">Ende der Folge ${t.num} 💕</p></div>
   <div class="row" style="justify-content:center;margin:14px 0">${(t.ex || []).length ? `<button class="btn ghost" data-act="sub" data-v="ex">✏️ К заданиям</button>` : ""}${nx ? `<button class="btn" data-act="open" data-id="${nx.id}">Folge ${nx.num} →</button>` : ""}</div>`;
   return h;
 }
+/* ---------- интерактивные истории: выборы ---------- */
+function chState(t){ READ.ch = READ.ch || {}; return READ.ch[t.id] || (READ.ch[t.id] = {}); }
+function parasHTML(t, paras, st){
+  let h = "";
+  for (const p of paras){
+    if (Array.isArray(p)){ h += `<p>${p.map(i => sentHTML(t.sents[i], i)).join(" ")}</p>`; continue; }
+    const c = t.choices[p.c], k = st[c.id];
+    h += choiceHTML(t, c, k);
+    if (!k) return {h, stop:true};
+    const o = c.opts.find(o => o.k === k);
+    if (o && o.paras.length){ const r = parasHTML(t, o.paras, st); h += r.h; if (r.stop) return {h, stop:true}; }
+  }
+  return {h, stop:false};
+}
+function choiceCode(t){
+  const st = chState(t), fin = t.choices.find(c => c.final);
+  const small = t.choices.filter(c => !c.final).map(c => st[c.id] || "?").join("");
+  return `${t.series} ${t.num} → ${fin && st[fin.id] ? st[fin.id].toUpperCase() : "?"}${small ? " · " + small : ""}`;
+}
+function choiceHTML(t, c, k){
+  if (!k) return `<div class="choice"><div class="cq">✦ ${esc(c.q)}</div>${c.opts.map(o => `<button class="copt" data-act="choose" data-c="${c.id}" data-k="${o.k}">${esc(o.de)}</button>`).join("")}
+    <details><summary>перевод</summary>${c.qru ? `<div>${esc(c.qru)}</div>` : ""}${c.opts.map(o => `<div>• ${esc(o.ru)}</div>`).join("")}</details>
+    ${c.final ? `<p class="small muted" style="margin:8px 0 0">От этого выбора зависит, как пойдёт следующая глава.</p>` : ""}</div>`;
+  const o = c.opts.find(o => o.k === k) || {de:"?"};
+  if (!c.final) return `<div class="chosen"><span>✦ ${esc(o.de)}</span><button data-act="unchoose" data-c="${c.id}" aria-label="выбрать иначе">↺</button></div>`;
+  const code = choiceCode(t);
+  return `<div class="choice"><div class="cq">✦ ${esc(o.de)}</div><p style="margin:4px 0">Следующую главу Claude напишет по твоему выбору. Когда захочешь продолжение, отправь ему эту строчку:</p>
+    <div class="code">${esc(code)}</div><div class="row" style="justify-content:center"><button class="btn sm" data-act="copyCode" data-code="${esc(code)}">📋 Скопировать</button><button class="btn sm ghost" data-act="unchoose" data-c="${c.id}">↺ Передумать</button></div></div>`;
+}
+function rerenderKeep(){ const y = window.scrollY; render(); window.scrollTo(0, y); }
 let lastTap = {t:0, i:-1}, scrollSaveT = 0;
 function bindReader(){
   const r = $("#reader"); if (!r) return;
@@ -967,6 +1007,9 @@ document.addEventListener("click", e => {
     case "exportFile": { const blob = new Blob([JSON.stringify(backupObj())], {type:"application/json"}); const u = URL.createObjectURL(blob); const l = document.createElement("a"); l.href = u; l.download = `Lernzimmer-progress-${new Date().toISOString().slice(0, 10)}.json`; document.body.appendChild(l); l.click(); setTimeout(() => { URL.revokeObjectURL(u); l.remove(); }, 1500); toast("Копия сохранена в «Загрузки» 💾"); break; }
     case "copyCode": { const code = btoa(unescape(encodeURIComponent(JSON.stringify(backupObj())))); const ta = $("#bk"); ta.value = code; ta.select(); try { navigator.clipboard.writeText(code).then(() => toast("Код скопирован 📋"), () => { document.execCommand("copy"); toast("Код скопирован 📋"); }); } catch(err){ document.execCommand("copy"); toast("Код скопирован 📋"); } break; }
     case "checkUpd": checkUpdate(true); break;
+    case "choose": { const st = chState(EP); st[b.dataset.c] = b.dataset.k; saveRead(); const c = EP.choices.find(x => x.id === b.dataset.c); rerenderKeep(); if (c && c.final) confetti(); break; }
+    case "unchoose": { const st = chState(EP); delete st[b.dataset.c]; saveRead(); rerenderKeep(); break; }
+    case "copyCode": { const code = b.dataset.code; (navigator.clipboard ? navigator.clipboard.writeText(code) : Promise.reject()).then(() => toast("Скопировано 💌")).catch(() => { window.prompt("Скопируй строчку:", code); }); break; }
     case "doUpd": location.reload(); break;
     case "pasteCode": { try { restore(JSON.parse(decodeURIComponent(escape(atob($("#bk").value.trim()))))); } catch(err){ toast("Код не подошёл 🙈"); } break; }
   }
