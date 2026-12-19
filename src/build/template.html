@@ -249,6 +249,7 @@ details[open] summary::after{content:" ▴"}
 const DATA = /*__DATA__*/null;
 const APP_VERSION = "__VERSION__";
 const IS_WEB = /^https?:$/.test(location.protocol);
+const NEW_URL = "https://lernzimmer-opal.vercel.app";
 /* ================= utils ================= */
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
@@ -594,6 +595,7 @@ function vTexts(){
   let h = "";
   const last = READ.last && textById(READ.last.id);
   h += `<div class="card soft row" style="gap:12px;flex-wrap:nowrap"><div style="width:64px;flex:none">${mascot(THEME.m, THEME.acc)}</div><div><b>${greet()}</b><div class="small muted">Тапни по слову — перевод слова. Два быстрых тапа — перевод всего предложения.</div></div></div>`;
+  h += `<div class="card" style="border-color:var(--accent)"><b>🚚 Lernzimmer переехал</b><div class="small">Новая версия живёт по адресу <b>${NEW_URL.replace("https://", "")}</b>. Нажми кнопку — откроется новая версия, и твой прогресс перенесётся туда.</div><div class="row" style="margin-top:8px"><button class="btn sm" data-act="moveApp">Перенести прогресс и открыть</button></div></div>`;
   if (last) h += `<button class="card" style="display:block;width:100%;text-align:left" data-act="open" data-id="${last.id}"><div class="small muted" style="font-weight:800">📌 ПРОДОЛЖИТЬ ЧТЕНИЕ</div><div class="ep" style="margin-top:6px"><div class="num">${last.num}</div><div><div class="t">${esc(last.title)}</div><div class="sub">${esc(last.series)}</div></div></div></button>`;
   for (const [s, list] of Object.entries(series)){
     h += `<h2>✿ ${esc(s)}</h2>`;
@@ -1007,6 +1009,7 @@ document.addEventListener("click", e => {
     case "exportFile": { const blob = new Blob([JSON.stringify(backupObj())], {type:"application/json"}); const u = URL.createObjectURL(blob); const l = document.createElement("a"); l.href = u; l.download = `Lernzimmer-progress-${new Date().toISOString().slice(0, 10)}.json`; document.body.appendChild(l); l.click(); setTimeout(() => { URL.revokeObjectURL(u); l.remove(); }, 1500); toast("Копия сохранена в «Загрузки» 💾"); break; }
     case "copyCode": { const code = btoa(unescape(encodeURIComponent(JSON.stringify(backupObj())))); const ta = $("#bk"); ta.value = code; ta.select(); try { navigator.clipboard.writeText(code).then(() => toast("Код скопирован 📋"), () => { document.execCommand("copy"); toast("Код скопирован 📋"); }); } catch(err){ document.execCommand("copy"); toast("Код скопирован 📋"); } break; }
     case "checkUpd": checkUpdate(true); break;
+    case "moveApp": { const code = btoa(unescape(encodeURIComponent(JSON.stringify(backupObj())))); location.href = NEW_URL + "/#import=" + encodeURIComponent(code); break; }
     case "choose": { const st = chState(EP); st[b.dataset.c] = b.dataset.k; saveRead(); const c = EP.choices.find(x => x.id === b.dataset.c); rerenderKeep(); if (c && c.final) confetti(); break; }
     case "unchoose": { const st = chState(EP); delete st[b.dataset.c]; saveRead(); rerenderKeep(); break; }
     case "copyChoice": { const code = b.dataset.code; (navigator.clipboard ? navigator.clipboard.writeText(code) : Promise.reject()).then(() => toast("Скопировано 💌")).catch(() => { window.prompt("Скопируй строчку:", code); }); break; }

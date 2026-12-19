@@ -2,6 +2,8 @@
 
 Приложение для немецкого: тексты с переводом по тапу, задания, тренажёры, интерактивные истории.
 
+Открыть: https://lernzimmer-opal.vercel.app (Vercel, проект anna-d17b/lernzimmer). Старая версия: https://blumsberry.github.io/lernzimmer/
+
 ## Устройство
 
 - `src/data/` — контент: тексты, глоссарии, упражнения, словарь тренажёра (форматы — в `scripts/content.ts`).
