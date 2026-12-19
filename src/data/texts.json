@@ -149,6 +149,31 @@
   "num": 17
  },
  {
+  "id": "tuer18",
+  "file": "tuer18.txt",
+  "num": 18
+ },
+ {
+  "id": "tuer19",
+  "file": "tuer19.txt",
+  "num": 19
+ },
+ {
+  "id": "tuer20",
+  "file": "tuer20.txt",
+  "num": 20
+ },
+ {
+  "id": "tuer21",
+  "file": "tuer21.txt",
+  "num": 21
+ },
+ {
+  "id": "tuer22",
+  "file": "tuer22.txt",
+  "num": 22
+ },
+ {
   "id": "schnee01",
   "file": "schnee01.txt",
   "num": 1,
