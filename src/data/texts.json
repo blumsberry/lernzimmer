@@ -178,5 +178,11 @@
   "file": "schnee01.txt",
   "num": 1,
   "noex": true
+ },
+ {
+  "id": "schnee02",
+  "file": "schnee02.txt",
+  "num": 2,
+  "noex": true
  }
 ]

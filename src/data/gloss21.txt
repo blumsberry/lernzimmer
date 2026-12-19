@@ -1,6 +1,6 @@
 # Глоссарий: новые формы из Unter einem Dach, Folge 8
 das Abendlied = вечерняя песня
-die Abfahrt = отъезд, отправление
+die Abfahrt = отъезд, отправление; спуск (на лыжах, сноуборде)
 abfangen: abgefangen = перехватить, поймать (кого-то)
 der Akkord = аккорд
 das Aluminium = алюминий
