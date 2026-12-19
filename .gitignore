@@ -1,0 +1,6 @@
+node_modules/
+dist/
+web/src/content/
+*.local
+.DS_Store
+__pycache__/
