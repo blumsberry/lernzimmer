@@ -1,442 +1,420 @@
 @ Tür an Tür | Folge 20: Über der Apotheke
 # Szene 1
-Am Montag um neun Uhr hielt Bastian den Lieferwagen des Cafés vor dem alten Haus am Marktplatz, und Thea stieg aus und klingelte bei Voss, bevor sie es sich anders überlegen konnte.
-= В понедельник в девять часов Бастиан остановил фургон кафе перед старым домом на рыночной площади, и Теа вышла и позвонила в квартиру Фосс, прежде чем успела передумать.
-+ überlegen = передумать (sich anders überlegen)
+Am Montag um halb drei, als im Halben Mond die letzten Mittagsgäste gezahlt hatten, fuhr Bastian den Lieferwagen des Cafés auf den Marktplatz, und Thea sprang hinaus und klingelte bei Voss, bevor sie es sich anders überlegen konnte.
+= В понедельник в половине третьего, когда в "Полумесяце" расплатились последние посетители, пришедшие на обед, Бастиан въехал на фургоне кафе на рыночную площадь, а Теа выпрыгнула и позвонила в дверь с табличкой "Фосс", прежде чем успела передумать.
 
-Sie wusste von dem Umzug seit Samstagabend.
-= Про переезд она знала с субботнего вечера.
-Selin hatte es ihr im Treppenhaus erzählt, mit Emil auf der Hüfte, so nebenbei, wie man erzählt, dass es morgen regnet: Tareks alte Wohnung über der Apotheke stehe leer, und ab Montag ziehe ein junger Mann ein, den Thea ja kenne.
-= Селин рассказала ей на лестнице, с Эмилем на бедре, мимоходом, как говорят, что завтра будет дождь: старая квартира Тарека над аптекой стоит пустая, и с понедельника туда въезжает молодой человек, которого Теа ведь знает.
-Leander hatte sie nicht gefragt.
-= Леандер её не просил.
-Er hatte niemanden gefragt.
-= Он никого не просил.
-Thea hatte am Sonntag um drei Uhr nachts auf dem Küchenboden Bastian gefragt, ob er ihr am Montag den Wagen leihe, und Bastian hatte gesagt, sein Wagen fahre niemand außer ihm, und er fahre um neun.
-= В воскресенье в три часа ночи на полу кухни Теа спросила Бастиана, не одолжит ли он ей в понедельник фургон, и Бастиан сказал, что на его фургоне не ездит никто, кроме него, и что он поедет в девять.
+Leander hatte niemanden um Hilfe gebeten.
+= Леандер никого не просил о помощи.
+Von dem Umzug wusste Thea durch Selin, die ihr am Samstagabend im Treppenhaus ganz beiläufig erzählt hatte, dass Tareks alte Wohnung über der Apotheke nicht mehr leer stehe und dass dort ab Montag ein junger Mann wohne, den Thea ja kenne.
+= О переезде Теа знала от Селин, которая в субботу вечером на лестнице как бы между делом рассказала, что старая квартира Тарека над аптекой больше не пустует и что с понедельника там живёт молодой человек, которого Теа ведь знает.
++ leer stehe = пустует (leer stehen)
+Thea hatte Bastian um drei Uhr nachts auf dem Küchenboden gefragt, ob sie seinen Wagen leihen könne, und er hatte zu Ende gekaut und gesagt, seinen Wagen fahre niemand außer ihm, also fahre er eben mit.
+= Теа спросила Бастиана в три часа ночи на полу кухни, можно ли одолжить его машину, а он дожевал и сказал, что его машину не водит никто, кроме него, так что он просто поедет с ней.
+Jule und Ömer hatten versprochen, bis sechs ohne ihn auszukommen.
+= Юле и Омер пообещали до шести обойтись без него.
 
-Die Tür ging auf.
-= Дверь открылась.
-Leander stand im weißen Flur in einem alten T-Shirt mit einem Umzugskarton in den Armen, und hinter ihm standen schon sechs weitere Kartons, und er sah Thea an und dann den Lieferwagen und dann Bastian, der ausgestiegen war und sich gegen die Motorhaube lehnte.
-= Леандер стоял в белой прихожей в старой футболке с коробкой для переезда в руках, за ним уже стояли ещё шесть коробок, и он посмотрел на Тею, потом на фургон, потом на Бастиана, который вышел из машины и прислонился к капоту.
+Die Tür ging auf, und Leander stand im weißen Flur und hielt einen Umzugskarton in den Armen, und hinter ihm stapelten sich sechs weitere.
+= Дверь открылась, и в белом коридоре стоял Леандер с коробкой для переезда в руках, а за ним громоздились ещё шесть.
+Er sah Thea an und dann den Lieferwagen, an dessen Motorhaube Bastian lehnte.
+= Он посмотрел на Тею, потом на фургон, к капоту которого прислонился Бастиан.
 „Ich habe niemanden gefragt“, sagte er.
 = “Я никого не просил”, — сказал он.
 
-„Ich weiß“, sagte Thea.
-= “Я знаю”, — сказала Теа.
-„Deshalb sind wir hier.
-= “Поэтому мы и здесь.
-Wenn du gefragt hättest, hätte ich vielleicht Nein gesagt.“
-= Если бы ты попросил, я, может, сказала бы нет.”
+„Deshalb sind wir ja hier“, sagte Thea.
+= “Поэтому мы и здесь”, — сказала Теа.
+„Wenn du gefragt hättest, hätte ich vielleicht Nein gesagt.“
+= “Если бы ты попросил, я бы, может, отказалась.”
 
-Er stand da mit dem Karton und sagte nichts, und Thea sah, dass er nicht wusste, was er mit seinem Gesicht machen sollte, und dass er es deshalb hinter dem Karton versteckte.
-= Он стоял с коробкой и ничего не говорил, и Теа видела, что он не знает, что делать со своим лицом, и потому прячет его за коробкой.
-Dann kam Bastian die Stufen herauf, nahm ihm den Karton aus den Armen und sah in den langen weißen Flur.
-= Потом Бастиан поднялся по ступенькам, забрал у него из рук коробку и заглянул в длинную белую прихожую.
-„Das hier ist alles?“, fragte er.
-= “Это всё?” — спросил он.
+Er hob den Karton ein Stück höher, sodass sie nur noch seine Augen sah, und in denen war etwas, das er offenbar lieber versteckte.
+= Он поднял коробку чуть выше, так что она видела только его глаза, а в них было что-то, что он явно предпочёл бы спрятать.
+Bastian kam die drei Stufen herauf, nahm ihm den Karton ab und sah den langen weißen Flur hinunter.
+= Бастиан поднялся на три ступеньки, забрал у него коробку и оглядел длинный белый коридор.
+„Ist das alles?“
+= “Это всё?”
 
 „Das ist mein Zimmer“, sagte Leander.
 = “Это моя комната”, — сказал Леандер.
 „Der Rest gehört meiner Mutter, bis auf das Sofa, das war von meiner Großmutter.“
-= “Остальное принадлежит матери, кроме дивана, он был бабушкин.”
+= “Остальное принадлежит матери, кроме дивана — он бабушкин.”
 
-Das Sofa war grün, aus schwerem Holz, mit geschnitzten Löwenfüßen, und es wog nach Bastians Schätzung so viel wie ein kleines Auto.
-= Диван был зелёный, из тяжёлого дерева, с резными львиными лапами, и весил, по оценке Бастиана, как небольшая машина.
-Die Kartons waren schnell im Wagen.
-= Коробки быстро оказались в фургоне.
-Thea trug die Holzbrettchen mit den sieben Perseus selbst, in einem Wäschekorb, und Leander sah ihr dabei zu und sagte nichts, und Bastian sah von einem zum anderen und sagte auch nichts.
-= Деревянные дощечки с семью Персеями Теа несла сама, в бельевой корзине, и Леандер смотрел на это и молчал, и Бастиан переводил взгляд с одного на другую и тоже молчал.
+Das Sofa war grün und schwer und hatte geschnitzte Löwenfüße, und nach Bastians Schätzung wog es so viel wie ein kleines Auto.
+= Диван был зелёный и тяжёлый, на резных львиных лапах, и, по оценке Бастиана, весил как небольшая машина.
+Die Kartons waren in einer Viertelstunde im Wagen.
+= Коробки за четверть часа оказались в фургоне.
+Die sieben Holzbrettchen mit dem eingebrannten Perseus trug Thea selbst in einem Wäschekorb hinaus, und Leander sah ihr dabei zu und sagte kein Wort.
+= Семь дощечек с выжженным Персеем Теа сама вынесла в бельевой корзине, а Леандер смотрел на неё и не сказал ни слова.
 
-Die Wohnung über der Apotheke lag am anderen Ende der Altstadt, in einer Gasse hinter der Kirche, und die Treppe dorthin war so schmal und so steil, dass Thea am Fuß stehen blieb und hinaufsah und wusste, dass das Sofa hier nicht hinaufkommen würde.
-= Квартира над аптекой находилась на другом конце старого города, в переулке за церковью, а лестница туда была такой узкой и крутой, что Теа остановилась внизу, посмотрела наверх и поняла, что диван сюда не пройдёт.
+Die Wohnung über der Apotheke lag in einer Gasse hinter der Kirche, und die Treppe hinauf war so schmal und steil, dass Leander unten stehen blieb und den Kopf schüttelte.
+= Квартира над аптекой была в переулке за церковью, и лестница наверх оказалась такой узкой и крутой, что Леандер остановился внизу и покачал головой.
+„Das kriegen wir nie da hoch.“
+= “Мы его ни за что туда не затащим.”
 
-„Das kriegen wir nie da hoch“, sagte Leander.
-= “Мы его ни за что туда не поднимем”, — сказал Леандер.
+„Doch, wenn ihr es hochkant nehmt und in der zweiten Kurve über das Geländer hebt“, sagte Thea.
+= “Затащите, если поставите на попа, а на втором повороте поднимете над перилами”, — сказала Теа.
 
-„Doch, wenn ihr es hochkant nehmt und an der zweiten Kurve über das Geländer hebt“, sagte Thea.
-= “Поднимете, если поставите на попа, а на втором повороте поднимете над перилами”, — сказала Теа.
-
-Bastian sah sie an, dann die Treppe, dann das Sofa.
-= Бастиан посмотрел на неё, потом на лестницу, потом на диван.
-„Sie hat recht“, sagte er zu Leander.
-= “Она права”, — сказал он Леандеру.
-„Ich habe sie im Juni auf dem Markt mit einem Sonnenschirm erlebt.
-= “Я видел её в июне на рынке с зонтом.
+Bastian sah erst sie an, dann die Treppe und dann Leander.
+= Бастиан посмотрел сначала на неё, потом на лестницу, потом на Леандера.
+„Sie ist auf einem Kutter groß geworden“, sagte er.
+= “Она выросла на рыболовном катере”, — сказал он.
+„Da lernt man, was durch eine Luke passt.
+= “Там учишься понимать, что пролезет в люк.
 Wenn sie sagt, es passt, dann passt es.“
 = Если она говорит, что пройдёт, значит, пройдёт.”
 
-Es passte, aber es dauerte zwanzig Minuten, und es gab zwei Momente, in denen das Sofa zwischen zwei Männern und einer Wand festsaß und niemand wusste, wie es weitergehen sollte, und Thea stand oben auf dem Absatz und sagte, wie es weiterging.
-= Диван прошёл, но это заняло двадцать минут, и было два момента, когда диван застревал между двумя мужчинами и стеной и никто не знал, как быть дальше, а Теа стояла наверху на площадке и говорила, как быть дальше.
-+ festsaß = застрял (festsitzen)
-„Nach links“, rief Thea, „nein, nach eurem Links, und jetzt dreht ihn, Bas, du musst tiefer, und Leander, hör auf zu ziehen und lass ihn schieben.“
-= “Влево, — кричала Теа, — нет, в ваше лево, а теперь поворачивайте, Бас, тебе надо ниже, а ты, Леандер, хватит тянуть, дай ему толкать.”
+Es passte, aber es dauerte zwanzig Minuten, und Thea stand die ganze Zeit oben auf dem Absatz und kommandierte zwei Männer, die beide größer waren als sie und beide nicht gewohnt waren, Befehle anzunehmen.
+= Прошёл, но на это ушло двадцать минут, и Теа всё это время стояла наверху на площадке и командовала двумя мужчинами, которые оба были выше неё и оба не привыкли подчиняться.
+„Nach links“, rief sie, „nein, nach eurem Links, Bas, du musst tiefer gehen, und Leander, hör auf zu ziehen und lass ihn schieben!“
+= “Влево, — крикнула она, — нет, в ваше лево! Бас, тебе надо ниже, а ты, Леандер, перестань тянуть и дай ему толкать!”
 
-„Ich gebe mir Mühe“, sagte Leander von unten, mit dem Gesicht an einem grünen Polster.
-= “Я стараюсь”, — сказал Леандер снизу, уткнувшись лицом в зелёную обивку.
+„Ich ziehe nicht“, sagte Leander, dessen Gesicht gegen ein grünes Polster gedrückt war.
+= “Я не тяну”, — сказал Леандер, прижатый лицом к зелёной обивке.
 
-„Du hast es eilig, das merke ich bis hier unten“, sagte Bastian.
-= “Ты торопишься, я это даже отсюда чувствую”, — сказал Бастиан.
-Das Ding hat hundert Jahre gewartet, es kann noch zwei Minuten warten.“
-= Эта штука сто лет ждала, подождёт ещё две минуты.”
+„Doch, und zwar so, dass ich es bis hier unten merke“, sagte Bastian.
+= “Тянешь, и так, что я это чувствую даже здесь внизу”, — сказал Бастиан.
+„Das Ding hat hundert Jahre gewartet, es kann noch zwei Minuten länger warten.“
+= “Эта штука ждала сто лет, подождёт ещё пару минут.”
 
-Beim zweiten Mal, als das Sofa an der Kurve hing, rutschte Bastian auf der Stufe ab, und das ganze Gewicht kam auf einmal auf Leanders Seite.
-= Во второй раз, когда диван завис на повороте, Бастиан соскользнул со ступеньки, и весь вес разом пришёлся на сторону Леандера.
-+ rutschte ab = соскользнул (abrutschen)
-Thea sah, wie Leander in die Knie ging und nicht losließ, und wie er die Last auffing, ohne zu zucken, und sie so lange hielt, bis Bastian wieder stand, und dann sagte er nur ruhig, als würde er einen Patienten umlagern: „Auf drei, eins, zwei, drei.“
-= Теа видела, как Леандер присел и не отпустил, как он принял груз, даже не дрогнув, и держал его, пока Бастиан снова не встал на ноги, а потом сказал только — спокойно, будто перекладывал пациента: “На счёт три: раз, два, три”.
-+ auffing = принял (auffangen)
-Und sie hoben es über das Geländer.
-= И они подняли его над перилами.
+In der zweiten Kurve rutschte Bastian auf einer ausgetretenen Stufe ab, und das ganze Gewicht kam auf einmal auf Leanders Seite.
+= На втором повороте Бастиан поскользнулся на стёртой ступеньке, и весь вес разом пришёлся на сторону Леандера.
+Thea sah, wie Leander in die Knie ging und trotzdem nicht losließ, wie er die Last hielt, bis Bastian wieder fest stand, und dann sagte er so ruhig, wie er wahrscheinlich mit Patienten sprach: „Auf drei.
+= Теа видела, как Леандер присел под тяжестью и всё равно не отпустил, как держал груз, пока Бастиан снова не встал твёрдо, а потом сказал так спокойно, как, наверное, говорил с пациентами: “На счёт три.
+Eins, zwei, drei.“
+= Раз, два, три.”
+Sie hoben das Sofa über das Geländer, und es war oben.
+= Они подняли диван над перилами, и он оказался наверху.
 
-Oben stellten sie das Sofa in das einzige Zimmer, unter die Dachschräge, und Bastian setzte sich darauf und wischte sich den Schweiß von der Stirn.
-= Наверху они поставили диван в единственную комнату, под скат крыши, и Бастиан сел на него и вытер пот со лба.
-Er sah Leander an, der am Fenster stand und sich die Schulter rieb, die Schulter mit dem gelben Fleck.
-= Он посмотрел на Леандера, который стоял у окна и растирал плечо — то самое, с жёлтым пятном.
-„Du trägst wie einer, der Leute trägt“, sagte Bastian.
-= “Ты носишь, как тот, кто носит людей”, — сказал Бастиан.
+Die Wohnung war ein einziges Zimmer unter der Dachschräge, mit einer Küchenzeile und einem Fenster zur Gasse, unter dem das grüne Kreuz der Apotheke leuchtete.
+= Квартира была одной комнатой под скатом крыши, с кухонным уголком и окном в переулок, под которым светился зелёный крест аптеки.
+Bastian ließ sich auf das Sofa fallen und wischte sich die Stirn.
+= Бастиан плюхнулся на диван и вытер лоб.
+Er sah Leander an, der am Fenster stand und sich die Schulter rieb.
+= Он посмотрел на Леандера, который стоял у окна и тёр плечо.
+„Du trägst wie einer, der Leute trägt“, sagte er.
+= “Ты носишь как человек, который носит людей”, — сказал он.
 
-„Das mache ich jedes Wochenende“, sagte Leander.
-= “Я этим каждые выходные занимаюсь”, — сказал Леандер.
-Treppen in Altbauten sind das Schlimmste.
-= Лестницы в старых домах — хуже всего.
-Die Leute wiegen meistens mehr als dieses Sofa und halten nicht still.“
-= Люди обычно весят больше этого дивана и не лежат спокойно.”
+„Ich trage Leute“, sagte Leander.
+= “Я и ношу людей”, — сказал Леандер.
+„Jedes Wochenende, durch Treppenhäuser wie dieses, und die meisten halten nicht so still wie ein Sofa.“
+= “Каждые выходные, по таким вот лестницам, и большинство из них не лежат так смирно, как диван.”
 
-Bastian nickte langsam.
-= Бастиан медленно кивнул.
-Es war ein kleines Nicken, aber Thea hatte gesehen, wie er im Juli bei der Hochzeit an Leander vorbeigesehen hatte, als wäre er Luft, und sie wusste, dass dieses Nicken etwas war.
-= Кивок был маленький, но Теа видела, как в июле на свадьбе он смотрел мимо Леандера, будто тот был пустым местом, и знала, что этот кивок кое-что значит.
+Bastian nickte langsam, und Thea kannte ihn inzwischen gut genug, um zu wissen, dass dieses Nicken bei ihm mehr bedeutete als ein Handschlag.
+= Бастиан медленно кивнул, и Теа уже достаточно хорошо его знала, чтобы понимать: этот кивок значит у него больше, чем рукопожатие.
 „Danke, Koch“, sagte Leander.
 = “Спасибо, повар”, — сказал Леандер.
 
-„Ich heiße Bastian“, sagte Bastian.
-= “Меня зовут Бастиан”, — сказал Бастиан.
-„Wer mit mir ein Sofa getragen hat, darf mich so nennen.“
-= “Кто тащил со мной диван, может меня так звать.”
+„Ich heiße Bastian“, sagte Bastian und stand auf.
+= “Меня зовут Бастиан”, — сказал Бастиан и встал.
+„Wer mit mir ein Sofa getragen hat, darf mich so nennen.
+= “Кто таскал со мной диван, может меня так называть.
+Und jetzt muss ich los, sonst brennt Ömer mir die Küche ab.“
+= А теперь мне пора, иначе Омер спалит мне кухню.”
+Im Vorbeigehen legte er Thea die Hand in den Nacken und küsste sie auf die Schläfe, vor Leander und ohne jede Eile, und dann polterte er die schmale Treppe hinunter.
+= Проходя мимо, он положил Тее ладонь на затылок и поцеловал её в висок — при Леандере и совершенно не спеша, а потом загрохотал вниз по узкой лестнице.
 
-Unten in der Gasse hupte ein Auto.
-= Внизу в переулке посигналила машина.
-Es war ein alter, verbeulter Pritschenwagen mit Erde auf der Ladefläche, und aus dem Wagen stieg ein Mann von sechzig Jahren in einer grünen Arbeitsjacke, mit grauem Bart und Händen, an denen die Erde so tief in den Fingern saß, dass kein Waschen sie mehr herausbekam.
-= Это был старый, помятый грузовичок с землёй в кузове, и из него вышел мужчина лет шестидесяти в зелёной рабочей куртке, с седой бородой и с руками, в пальцы которых земля въелась так глубоко, что никакое мытьё её уже не вымывало.
-Er nahm drei Blumentöpfe von der Ladefläche, in denen kleine kahle Zweige steckten, und trug sie die schmale Treppe hinauf, als wäre es nichts.
-= Он снял с кузова три цветочных горшка, в которых торчали маленькие голые веточки, и понёс их по узкой лестнице, будто это ничего не стоило.
+Leander sah aus dem Fenster, und Thea sah, wie er die Kiefer zusammenpresste, und dann hupte unten in der Gasse ein Auto, und sein Gesicht wurde mit einem Schlag ein anderes.
+= Леандер смотрел в окно, и Теа видела, как он стиснул челюсти, а потом внизу в переулке посигналила машина, и его лицо разом стало другим.
 
-„Hallo, Papa“, sagte Leander an der Tür, und Thea hatte ihn dieses Wort noch nie sagen hören, und sie hörte, wie anders er es sagte als „meine Mutter“.
-= “Привет, папа”, — сказал Леандер в дверях, и Теа ещё ни разу не слышала, чтобы он произносил это слово, и услышала, насколько иначе он его произносит, чем "моя мать".
+# Szene 2
+Es war ein alter Pritschenwagen mit Erde auf der Ladefläche, und der Mann, der ausstieg, trug eine grüne Arbeitsjacke und hatte einen grauen Bart und Hände, aus denen die Erde mit keiner Seife mehr herausging.
+= Это был старый бортовой грузовичок с землёй в кузове, а мужчина, который из него вышел, был в зелёной рабочей куртке, с седой бородой и руками, из которых землю уже не отмыло бы никакое мыло.
+Er nahm drei Blumentöpfe mit kahlen Zweigen von der Ladefläche und trug sie die Treppe hinauf, ohne ein einziges Mal anzuhalten.
+= Он снял с кузова три цветочных горшка с голыми веточками и понёс их по лестнице наверх, ни разу не остановившись.
+
+„Hallo, Papa“, sagte Leander an der Tür.
+= “Привет, папа”, — сказал Леандер в дверях.
+Thea hatte ihn dieses Wort noch nie sagen hören, und es klang ganz anders als „meine Mutter“.
+= Теа никогда не слышала, чтобы он произносил это слово, и звучало оно совсем не так, как "моя мать".
 
 „Ich habe dir Rosen mitgebracht“, sagte der Mann und stellte die Töpfe auf das Fensterbrett.
 = “Я привёз тебе розы”, — сказал мужчина и поставил горшки на подоконник.
-„Ableger von der Rose am Pavillon, an der du gelernt hast, wie man jemanden wiederbelebt.
-= “Черенки с той розы у беседки, у которой ты научился оживлять людей.
-Die hier sind härter als die Mutterpflanze.
-= Эти выносливее материнского куста.
-Die überleben auch einen Medizinstudenten.“
-= Они переживут даже студента-медика.”
+„Ableger von der alten Rose am Gartenhaus, unter der du dich als Kind vor deinen Hauslehrern versteckt hast.
+= “Черенки от старой розы у садового домика, под которой ты в детстве прятался от своих домашних учителей.
+Die sind härter als die Mutterpflanze und überleben sogar einen Mann, der nur nachts nach Hause kommt.“
+= Они выносливее материнского куста и переживут даже человека, который приходит домой только ночью.”
+Er drehte sich zu Thea um und gab ihr die Hand, und seine Hand war rau und warm.
+= Он повернулся к Тее и подал ей руку, и рука у него была шершавая и тёплая.
+„Ich bin Ben, und Sie sind Thea“, sagte er.
+= “Я Бен, а вы Теа”, — сказал он.
+„Er hat Sie mir im August um vier Uhr morgens am Telefon beschrieben, eine halbe Stunde lang.
+= “Он описывал мне вас в августе в четыре утра по телефону, полчаса подряд.
+So lange habe ich ihn seit seinem zwölften Lebensjahr nicht mehr reden hören.“
+= Так долго он не разговаривал со мной с двенадцати лет.”
 
-„Ich bin kein Medizinstudent.“
-= “Я не студент-медик.”
+Leander wurde rot bis zu den Ohren, und Thea musste sich auf die Lippe beißen, weil sie es zum ersten Mal sah.
+= Леандер покраснел до ушей, и Тее пришлось прикусить губу, потому что она видела это впервые.
 
-„Eben.
-= “Вот именно.
-Dann überleben sie dich erst recht.“
-= Тогда тебя они переживут и подавно.”
-Der Mann drehte sich zu Thea um und gab ihr die Hand, und seine Hand war rau und warm und sehr sanft.
-= Мужчина повернулся к Тее и протянул ей руку, и рука у него была шершавая, тёплая и очень бережная.
-„Ich bin Ben“, sagte er.
-= “Я Бен”, — сказал он.
-„Sie sind Thea.
-= “Вы Теа.
-Er hat Sie mir beschrieben, im August, um vier Uhr morgens am Telefon.
-= Он описал мне вас в августе, в четыре утра по телефону.
-Er hat eine halbe Stunde geredet.
-= Он говорил полчаса.
-Ich habe ihn seit seinem zwölften Lebensjahr nicht mehr so lange reden hören.“
-= Я с его двенадцати лет не слышал, чтобы он так долго говорил.”
+„Weiß deine Mutter, dass du hier bist?“, fragte Leander.
+= “Мать знает, что ты здесь?” — спросил Леандер.
 
-Leander wurde rot.
-= Леандер покраснел.
-Thea hatte ihn noch nie rot werden sehen, nicht im Hörsaal, nicht in der Kuppel, nicht auf dem Parkdeck, und sie sah es jetzt, bis zu den Ohren, und sie musste sich auf die Lippe beißen.
-= Теа ещё никогда не видела, чтобы он краснел, — ни в аудитории, ни в куполе, ни на парковке, — а теперь видела, до самых ушей, и ей пришлось прикусить губу.
+„Natürlich nicht“, sagte Ben freundlich.
+= “Конечно, нет”, — дружелюбно сказал Бен.
+„Ich bin der Vierte, und der Einzige, der Rosen kann.
+= “Я четвёртый, и единственный, кто умеет обращаться с розами.
+Die anderen drei können Banken leiten, Botschaften führen und Herzen aufschneiden, aber eine Rose stirbt ihnen unter den Händen.
+= Остальные трое умеют управлять банками, посольствами и вскрывать сердца, но роза у них в руках гибнет.
+Und wenn man der Vierte ist, fällt es keinem auf, wenn man mal einen Nachmittag fehlt.“
+= А если ты четвёртый, никто не заметит, что тебя полдня нет.”
+Er sagte es ohne Bitterkeit, und dann kniete er sich vor das Fensterbrett und drückte die Erde in den Töpfen fest, und Thea sah, dass Leander ihm dabei zusah und sich die ganze Zeit nicht vom Fenster rührte.
+= Он сказал это без горечи, а потом опустился на колени у подоконника и примял землю в горшках, и Теа увидела, что Леандер смотрит на него и всё это время не отходит от окна.
 
-Ben sah sich in dem kleinen Zimmer um, auf das grüne Sofa und die Kartons und die sieben Holzbrettchen im Wäschekorb, und dann auf Bastian, der noch auf dem Sofa saß.
-= Бен оглядел маленькую комнату: зелёный диван, коробки, семь деревянных дощечек в бельевой корзине, — а потом Бастиана, который всё ещё сидел на диване.
-„Sie sind der Koch“, sagte er.
-= “Вы повар”, — сказал он.
-„Er hat Sie auch beschrieben.
-= “Он и вас описывал.
-Er hat gesagt, Sie seien größer als die Tür.
-= Сказал, что вы выше двери.
-Das stimmt ja.“
-= Так и есть.”
+Ben blieb eine Stunde und hängte die Lampe auf, die Leander seit dem Vormittag nicht an die Decke bekommen hatte, und er erzählte Thea, wie Leander mit sieben einen Igel mit einem Löffel gefüttert hatte, und Leander sagte dreimal „Papa“ in einem Ton, der eigentlich „Hör auf“ bedeutete.
+= Бен пробыл час: повесил лампу, которую Леандер с утра никак не мог прикрепить к потолку, и рассказал Тее, как Леандер в семь лет кормил ежа с ложечки, а Леандер трижды сказал "папа" таким тоном, который на самом деле означал "перестань".
+Dann sah Ben auf die Uhr, sagte, um sieben sei Charlotte aus Düsseldorf zurück, und fuhr mit seinem verbeulten Wagen davon.
+= Потом Бен посмотрел на часы, сказал, что в семь Шарлотта вернётся из Дюссельдорфа, и уехал на своём помятом грузовичке.
 
-„Und Sie sind der Gärtner“, sagte Bastian.
-= “А вы садовник”, — сказал Бастиан.
+Thea blieb am Fenster stehen.
+= Теа осталась стоять у окна.
+Unten in der Gasse, wo sonst immer das schwarze Motorrad gestanden hatte, wenn Leander irgendwo war, stand nur ein Fahrrad mit einem rostigen Korb, und an einem Haken neben der Tür hing sein Helm.
+= Внизу в переулке, там, где раньше всегда стоял чёрный мотоцикл, если Леандер был где-то рядом, стоял только велосипед с ржавой корзинкой, а на крючке у двери висел его шлем.
+„Wo ist dein Motorrad?“
+= “Где твой мотоцикл?”
 
-„Der vierte Mann seiner Mutter“, sagte Ben freundlich.
-= “Четвёртый муж его матери”, — дружелюбно сказал Бен.
-„Ich bin der Vierte.
-= “Я четвёртый.
-Und der Einzige, der Rosen kann.
-= И единственный, кто умеет с розами.
-Die anderen drei können Banken und Botschaften und Herzen aufschneiden, aber eine Rose stirbt ihnen unter den Händen weg.“
-= Остальные трое умеют управлять банками, посольствами и вскрывать сердца, а роза у них под руками умирает.”
-Er sagte es ohne Bitterkeit, so wie man über das Wetter spricht.
-= Он сказал это без горечи, как говорят о погоде.
-Bastian sah ihn lange an, und Thea sah, wie er etwas fragen wollte und es nicht tat.
-= Бастиан долго на него смотрел, и Теа видела, что он хочет о чём-то спросить и не спрашивает.
+„Verkauft, im September“, sagte Leander hinter ihr.
+= “Продан, в сентябре”, — сказал Леандер у неё за спиной.
+„Die Miete ist bis März bezahlt, und ab März mache ich mehr Schichten.“
+= “Квартплата внесена до марта, а с марта я буду брать больше смен.”
 
-Später, als Bastian mit Ben hinunterging, um die letzten Kartons zu holen, blieb Thea am Fenster stehen.
-= Позже, когда Бастиан с Беном пошли вниз за последними коробками, Теа осталась стоять у окна.
-Unten auf dem Marktplatz bauten zwei Männer einen Stand ab, und die Glocke der Kirche schlug zwölf.
-= Внизу на рыночной площади двое мужчин разбирали прилавок, и церковный колокол пробил двенадцать.
-Leander stand hinter ihr an der Tür, nicht nah, und hielt die Hand auf der Klinke, als müsse er sich daran festhalten.
-= Леандер стоял позади неё, не близко, у двери, держа руку на ручке, будто ему нужно было за что-то держаться.
+Thea erinnerte sich an den Wind auf der Rheinbrücke und an seinen Rücken unter ihren Händen, und ihr Hals wurde eng.
+= Теа вспомнила ветер на мосту через Рейн и его спину под своими ладонями, и у неё перехватило горло.
+Sie drehte sich um.
+= Она обернулась.
+„Warum hast du mir das nicht gesagt?“
+= “Почему ты мне не сказал?”
 
-„Warum bist du gekommen?“, fragte er.
-= “Почему ты пришла?” — спросил он.
+„Damit du mich bemitleidest?“
+= “Чтобы ты меня жалела?”
+Er stand an der Tür und hatte die Hand an der Klinke.
+= Он стоял у двери, держась за ручку.
+„Du hast mir ein Sofa unters Dach gebracht, Lindner.
+= “Ты притащила мне диван под самую крышу, Линднер.
+Das reicht für ein Jahr Mitleid.“
+= Этого хватит на год жалости.”
 
-„Weil du allein gewesen wärst.“
-= “Потому что иначе ты был бы один.”
+„Das war kein Mitleid.“
+= “Это была не жалость.”
 
-„Ich bin oft allein.
-= “Я часто один.
-Ich kann das.“
-= Я умею.”
+„Was war es dann?“
+= “А что тогда?”
 
-„Ich weiß“, sagte Thea.
-= “Я знаю”, — сказала Теа.
-„Das ist ja das Problem.“
-= “В том-то и беда.”
+Thea wusste es nicht genau, und das ärgerte sie mehr als alles andere an diesem Nachmittag.
+= Теа и сама толком не знала, и это злило её больше всего остального за этот день.
+„Du wärst allein gewesen“, sagte sie.
+= “Ты был бы один”, — сказала она.
+
+„Ich bin oft allein, ich kann das.“
+= “Я часто бываю один, я это умею.”
+
+„Ich weiß, und genau das gefällt mir nicht.“
+= “Знаю, и именно это мне не нравится.”
 
 Er ließ die Klinke los.
 = Он отпустил ручку.
-„Ich warte nicht auf Vergebung, Lindner“, sagte er.
-= “Я не жду прощения, Линднер”, — сказал он.
-„Ich will, dass du das weißt.
-= “Я хочу, чтобы ты это знала.
-Ich mache nur weiter, was richtig ist, so lange, bis es normal ist.
-= Я просто буду делать то, что правильно, до тех пор, пока это не станет нормой.
-Und wenn du irgendwann sagst, es reicht, dann reicht es.
-= А если ты когда-нибудь скажешь, что хватит, значит, хватит.
-Aber ich warte nicht darauf.“
-= Но ждать этого я не буду.”
+Er kam nicht näher, aber er sah sie an, und bei diesem Blick musste Thea an das Parkdeck am Klinikum denken.
+= Ближе он не подошёл, но посмотрел на неё, и от этого взгляда Теа вспомнила парковочную площадку у клиники.
+„Ich warte nicht auf Vergebung, Thea“, sagte er.
+= “Я не жду прощения, Теа”, — сказал он.
+„Ich mache nur weiter mit dem, was richtig ist.
+= “Я просто продолжаю делать то, что правильно.
+Wenn du mir irgendwann verzeihst, merke ich das schon, du musst es nicht ansagen.“
+= Если ты когда-нибудь меня простишь, я это и так замечу, объявлять не обязательно.”
 
-Thea drehte sich zu ihm um.
-= Теа повернулась к нему.
-Sie hatte sich vorgenommen, nichts zu sagen, freundlich zu sein und die Kartons zu tragen und wieder zu gehen.
-= Она собиралась ничего не говорить, быть приветливой, носить коробки и уйти.
-Aber er stand da an der Tür mit seinen roten Ohren, und sie hörte sich sprechen, bevor sie es entschieden hatte.
-= Но он стоял у двери со своими красными ушами, и она услышала, что говорит, раньше, чем решила.
-„Ich bin noch wütend auf dich“, sagte sie.
-= “Я всё ещё злюсь на тебя”, — сказала она.
-„So wütend, dass ich nachts aufwache und mir Sätze ausdenke, die ich dir sagen will.
-= “Так злюсь, что просыпаюсь ночью и придумываю фразы, которые хочу тебе сказать.
-Und dann wache ich auf und merke, dass ich die ganze Nacht mit dir geredet habe.
-= А потом просыпаюсь и понимаю, что всю ночь разговаривала с тобой.
-Das ist auch nicht normal, Voss.
-= Это тоже ненормально, Фосс.
-Ich bin noch nicht fertig mit dir.
-= Я с тобой ещё не закончила.
-Weder so noch so.“
-= Ни так, ни этак.”
+Er nannte sie so selten beim Vornamen, dass Thea für einen Moment vergaß, was sie hatte sagen wollen.
+= Он так редко называл её по имени, что Теа на мгновение забыла, что хотела сказать.
+Sie ging zur Tür, und er trat zur Seite, aber in dem schmalen Flur reichte das nicht, und für einen Moment standen sie so dicht voreinander, dass sie seinen Atem spürte und sah, wie seine Hand sich am Türrahmen festhielt.
+= Она пошла к двери, и он отступил в сторону, но в узкой прихожей этого не хватило, и на мгновение они оказались так близко друг к другу, что она почувствовала его дыхание и увидела, как его рука вцепилась в дверной косяк.
+Er rührte sie nicht an.
+= Он к ней не прикоснулся.
 
-Leander sah sie an.
-= Леандер смотрел на неё.
-Er sagte nichts, und sie sah, wie er sich zwang, nichts zu sagen, weil jedes Wort, das er jetzt sagen konnte, eine Wette gewesen wäre.
-= Он ничего не сказал, и она видела, как он заставляет себя молчать, потому что любое слово, которое он сейчас мог бы сказать, было бы пари.
-Unten auf der Treppe kamen Bastian und Ben mit den letzten Kartons herauf, und Bastian sang, laut und falsch, und Ben pfiff die zweite Stimme dazu.
-= Внизу по лестнице поднимались Бастиан и Бен с последними коробками, и Бастиан пел, громко и фальшиво, а Бен насвистывал вторым голосом.
+„Ich bin noch nicht fertig mit dir, Leander“, sagte sie.
+= “Я с тобой ещё не закончила, Леандер”, — сказала она.
+„Weder so noch so.“
+= “Ни так, ни этак.”
 
-# Szene 2
-Am Dienstag um elf Uhr saß Thea in Zimmer 314 auf dem Stuhl vor Hagens Schreibtisch und hatte einen Ausdruck mit dem ersten Entwurf der Veröffentlichung über 812407 auf den Knien.
-= Во вторник в одиннадцать часов Теа сидела в комнате 314 на стуле перед письменным столом Хагена и держала на коленях распечатку первого черновика публикации об 812407.
-Die Tür stand offen, wie es die Dekanin seit Mittwoch von allen Professoren verlangte, die mit Studierenden allein in einem Raum waren, und Hagen las ihren Entwurf mit dem roten Stift in der Hand und ohne ein Wort.
-= Дверь была открыта, как деканша со среды требовала от всех профессоров, остававшихся в комнате наедине со студентами, а Хаген читал её черновик с красной ручкой в руке и не говорил ни слова.
+„Das klingt wie eine Drohung.“
+= “Звучит как угроза.”
 
-Er war nicht mehr ihr Mentor.
-= Он больше не был её ментором.
-Ihr neuer Mentor war Professor Wiese, der sie gestern zu sich gerufen hatte, um ihr mitzuteilen, dass er ihr Mentor sei, und der während des Gesprächs zweimal eingenickt war.
-= Её новым ментором был профессор Визе, который вчера вызвал её к себе, чтобы сообщить, что он её ментор, и который за время разговора дважды задремал.
-+ eingenickt = задремал (einnicken)
-Beim zweiten Mal hatte er im Aufwachen gesagt, sie solle mit dem Asteroiden zu Hagen gehen, der verstehe davon mehr, und er selbst verstehe ohnehin nur noch von Schwarzen Löchern etwas und auch davon immer weniger.
-= Во второй раз, проснувшись, он сказал, чтобы с астероидом она шла к Хагену — тот в этом больше понимает, а сам он разбирается разве что в чёрных дырах, да и в них всё меньше.
+„Das ist auch eine“, sagte Thea und ging die Treppe hinunter, und erst unten in der Gasse merkte sie, dass sie lächelte.
+= “Это и есть угроза”, — сказала Теа и спустилась по лестнице, и только внизу в переулке заметила, что улыбается.
 
-„Die Einleitung ist zu lang“, sagte Hagen.
-= “Введение слишком длинное”, — сказал Хаген.
-„Die Leute, die das lesen, wissen, was ein Asteroid ist.
-= “Люди, которые это читают, знают, что такое астероид.
-Fang mit der Platte an.
-= Начни с пластинки.
-Achtzehnter September neunzehnhundertachtundsiebzig, vierzig Minuten Belichtung, ein Strich an einer Stelle, an der niemand gesucht hat.
-= Восемнадцатое сентября тысяча девятьсот семьдесят восьмого, сорок минут выдержки, штрих там, где никто не искал.
+# Szene 3
+Um zehn Uhr abends stand Thea auf der Terrasse, und auf der anderen Seite des Lavendels drehte Hagen die Kurbel des Pavillons, bis das Dach einen breiten Spalt Himmel freigab.
+= В десять вечера Теа стояла на террасе, а по другую сторону лаванды Хаген крутил ручку павильона, пока крыша не открыла широкую полосу неба.
+Sie hatte sich den ganzen Weg aus der Altstadt überlegt, was sie sagen würde, und jetzt sagte sie es, bevor er sich umdrehen konnte.
+= Всю дорогу из старого города она обдумывала, что скажет, и теперь сказала это, прежде чем он успел обернуться.
+„Ich war gestern bei Bas, die ganze Nacht.
+= “Вчера я была у Баса, всю ночь.
+Ich wollte, dass du es von mir hörst.“
+= Я хотела, чтобы ты услышал это от меня.”
+
+Hagen ließ die Kurbel los.
+= Хаген отпустил ручку.
+„Den Satz habe ich im August im Keller zu Bas gesagt“, sagte er.
+= “Эту фразу я в августе сказал в подвале Басу”, — сказал он.
+„Da war es zu spät, er hatte es längst von dir gehört.
+= “Тогда было уже поздно, он давно всё услышал от тебя.
+Heute früh hat er mir den Kaffee hingestellt und gesagt, das erzählst du mir selbst oder keiner.“
+= А сегодня утром он поставил передо мной кофе и сказал, что об этом мне расскажешь ты сама или никто.”
+Er kam zu den Kästen und blieb auf seiner Seite stehen.
+= Он подошёл к ящикам и остановился на своей стороне.
+„Gestern habe ich das Dach nicht aufgemacht, obwohl der Himmel nach dem Regen so klar war wie seit Wochen nicht.
+= “Вчера я не открыл крышу, хотя после дождя небо было таким ясным, каким не было уже несколько недель.
+Ich wollte nicht wissen, ob unten im Garten bei Bas Licht brennt.
+= Я не хотел знать, горит ли внизу, в саду у Баса, свет.
+Ich bin sechsunddreißig, und das ist kindisch, und ich habe es trotzdem nicht aufgemacht.“
+= Мне тридцать шесть, это ребячество, и всё равно я её не открыл.”
+
+„Und heute hast du es aufgemacht.“
+= “А сегодня открыл.”
+
+„Heute ist mir egal, was unten brennt“, sagte Hagen.
+= “Сегодня мне всё равно, что горит внизу”, — сказал Хаген.
+„Am Freitag habe ich dir gesagt, dass ich mich daran gewöhnen muss.
+= “В пятницу я сказал тебе, что мне придётся к этому привыкнуть.
+Ich gewöhne mich nicht daran, Thea.
+= Я не привыкаю, Теа.
+Ich habe nur beschlossen, dass ich deswegen nicht auf meiner Seite bleibe.“
+= Я просто решил, что не буду из-за этого оставаться на своей стороне.”
+
+Er stieg über den mittleren Kasten, und Thea griff in seinen Pullover und zog ihn zu sich, bevor er die Hand nach ihr ausstrecken konnte.
+= Он перешагнул через средний ящик, и Теа вцепилась в его свитер и притянула его к себе, прежде чем он успел протянуть к ней руку.
+Wer von ihnen den anderen danach über den Lavendel gezogen hatte, wussten sie später beide nicht mehr, und das Dach des Pavillons blieb die ganze Nacht offen, ohne dass einer von ihnen ein einziges Mal hindurchsah.
+= Кто из них потом перетащил другого через лаванду, оба уже не помнили, а крыша павильона всю ночь оставалась открытой, и ни один из них ни разу в неё не посмотрел.
+
+# Szene 4
+Am Dienstag um zehn Uhr hatte Hagen Sprechstunde, und vor Zimmer 314 saßen zwei Erstsemester auf dem Boden, als Thea sich an ihnen vorbei in die offene Tür schob.
+= Во вторник в десять у Хагена были приёмные часы, и перед кабинетом 314 на полу сидели двое первокурсников, когда Теа протиснулась мимо них в открытую дверь.
+Sie hatte den ersten Entwurf der Veröffentlichung über 812407 dabei, ausgedruckt und schon mit Kaffee befleckt, und einen neuen Mentor, den sie seit gestern früh hatte.
+= У неё с собой был первый черновик публикации о 812407, распечатанный и уже заляпанный кофе, и новый ментор, который был у неё со вчерашнего утра.
+
+Professor Wiese hatte sie zu sich gerufen, um ihr mitzuteilen, dass er jetzt ihr Mentor sei, und war während des Gesprächs zweimal eingenickt.
+= Профессор Визе вызвал её к себе, чтобы сообщить, что теперь он её ментор, и за время разговора дважды задремал.
+Beim zweiten Aufwachen hatte er gesagt, mit dem Asteroiden solle sie zu Hagen gehen, er selbst verstehe nur noch etwas von Schwarzen Löchern und davon jedes Jahr weniger.
+= Проснувшись во второй раз, он сказал, что с астероидом ей лучше идти к Хагену: сам он разбирается только в чёрных дырах, да и в них с каждым годом всё меньше.
+
+Hagen las den Entwurf mit dem roten Stift in der Hand, und Thea sah, dass er ihr Haargummi am Handgelenk trug, das schwarze, das sie heute Morgen um sechs in seiner Wohnung vergeblich gesucht hatte.
+= Хаген читал черновик с красной ручкой в руке, и Теа увидела, что у него на запястье её резинка для волос — та самая чёрная, которую она сегодня в шесть утра безуспешно искала в его квартире.
+Draußen auf dem Gang saßen zwei Studenten, die es sehen konnten, und er trug es, als gehöre es dorthin.
+= Снаружи в коридоре сидели двое студентов, которые могли это видеть, а он носил её так, будто ей там самое место.
+
+„Die Einleitung ist zu lang“, sagte er.
+= “Введение слишком длинное”, — сказал он.
+„Wer das liest, weiß, was ein Asteroid ist.
+= “Кто это читает, знает, что такое астероид.
+Fang mit der Platte an, mit dem achtzehnten September neunzehnhundertachtundsiebzig und vierzig Minuten Belichtung und einem Strich an einer Stelle, wo niemand gesucht hat.
+= Начни с пластинки — с восемнадцатого сентября тысяча девятьсот семьдесят восьмого, сорока минут выдержки и штриха там, где никто не искал.
 Das will man lesen.“
 = Вот что хочется читать.”
 
 „Das ist Wilhelms Teil.“
 = “Это часть Вильгельма.”
 
-„Dann fang mit Wilhelm an.“
-= “Тогда начни с Вильгельма.”
+„Dann fang eben mit Wilhelm an.“
+= “Значит, начни с Вильгельма.”
+Er gab ihr die Blätter zurück, und als sie danach griff, hielt er ihre Hand einen Moment fest und streifte ihr dabei langsam das Haargummi über die Finger auf ihr eigenes Handgelenk, und sein Daumen blieb kurz auf der Stelle, wo der Puls schlug.
+= Он вернул ей листы, а когда она за ними потянулась, на мгновение удержал её руку и при этом медленно стянул резинку через её пальцы на её собственное запястье, и его большой палец ненадолго задержался там, где бился пульс.
+„Das hast du vergessen“, sagte er leise.
+= “Ты это забыла”, — тихо сказал он.
 
-Thea schrieb es sich auf den Rand.
-= Теа записала это на полях.
-Sie merkte, dass er sie nicht ansah, wenn er über die Arbeit sprach, und dass er sie sehr wohl ansah, wenn sie schrieb und den Kopf gesenkt hatte, und dass er wusste, dass sie es merkte.
-= Она замечала, что он не смотрит на неё, когда говорит о работе, и очень даже смотрит, когда она пишет, опустив голову, и что он знает, что она это замечает.
-Sie hatte ihn seit Samstag in der Werkstatt nicht gesehen.
-= С субботы в мастерской она его не видела.
-Am Sonntagabend hatte er nicht im Pavillon gesessen, das Dach war zu geblieben, obwohl der Himmel nach dem Regen klar gewesen war.
-= В воскресенье вечером он не сидел в павильоне — крыша осталась закрытой, хотя после дождя небо было ясным.
+„Die Tür ist offen, Lorenz.“
+= “Дверь открыта, Лоренц.”
 
-„Am Sonntag war der Himmel klar“, sagte sie.
-= “В воскресенье было ясно”, — сказала она.
+„Ich habe vor dem halben Kuratorium gesagt, dass ich um dich werbe.
+= “Я перед половиной кураториума сказал, что ухаживаю за тобой.
+Wer jetzt über den Gang geht, erfährt nichts Neues.“
+= Кто сейчас идёт по коридору, ничего нового не узнает.”
 
-Er legte den roten Stift hin.
-= Он положил красную ручку.
-„Ich weiß“, sagte er.
-= “Я знаю”, — сказал он.
-„Ich habe das Dach nicht aufgemacht, weil ich nicht wissen wollte, ob unten im Garten Licht brennt.
-= “Я не открыл крышу, потому что не хотел знать, горит ли внизу в саду свет.
-Das ist kindisch.
-= Это ребячество.
-Ich bin sechsunddreißig, und es ist kindisch, und ich habe es trotzdem nicht aufgemacht.“
-= Мне тридцать шесть, это ребячество, и я всё равно её не открыл.”
+Es klopfte an den Türrahmen.
+= В дверной косяк постучали.
+Leander stand dort, mit dem Rucksack über der Schulter und einer Mappe unter dem Arm, und sah auf Hagens Hand, die noch immer Theas Handgelenk hielt.
+= Там стоял Леандер с рюкзаком на плече и папкой под мышкой и смотрел на руку Хагена, которая всё ещё держала запястье Теи.
+Hagen ließ los, ohne Eile.
+= Хаген отпустил, не торопясь.
+„Herr Voss“, sagte er.
+= “Господин Фосс”, — сказал он.
+„Sie sind nicht in meiner Sprechstundenliste.“
+= “Вас нет в моём списке на приём.”
 
-Thea sah ihn an.
-= Теа посмотрела на него.
-Er hatte es gesagt, ohne die Stimme zu senken, obwohl die Tür offen war, und auf dem Gang gingen Leute vorbei.
-= Он сказал это, не понижая голоса, хотя дверь была открыта и по коридору ходили люди.
-„Ich habe gesagt, keiner verschweigt etwas“, sagte er.
-= “Я говорил, что никто ничего не скрывает”, — сказал он.
-„Das gilt auch für das, was mir peinlich ist.“
-= “Это касается и того, за что мне стыдно.”
+„Nein, ich bin nur hier, weil es keinen anderen gibt“, sagte Leander und kam herein.
+= “Нет, я здесь только потому, что больше не к кому”, — сказал Леандер и вошёл.
+Er legte die Mappe auf den Schreibtisch, neben Theas Entwurf.
+= Он положил папку на стол рядом с черновиком Теи.
+„Professor Roloff betreut meine Bachelorarbeit nicht mehr, sie hat es mir gestern geschrieben, ohne Grund.
+= “Профессор Ролофф больше не руководит моей бакалаврской, вчера она мне написала, без объяснения причин.
+Die Arbeit ist die Bahn von 812407, und Sie sind der Einzige am Institut, der diese Bahn nachgerechnet hat.
+= Работа — орбита 812407, а вы единственный в институте, кто эту орбиту пересчитывал.
+Ich weiß, dass Sie mich hassen.
+= Я знаю, что вы меня ненавидите.
+Ich frage trotzdem.“
+= И всё равно прошу.”
 
-Er stand auf, kam um den Schreibtisch herum und setzte sich vor ihr auf die Kante, so nah, dass seine Knie ihre berührten.
-= Он встал, обошёл стол и сел на край прямо перед ней, так близко, что его колени касались её колен.
-Er nahm ihr den Entwurf vom Schoß, legte ihn hinter sich auf den Tisch und nahm dann ihre Hand.
-= Он забрал у неё с колен черновик, положил его позади себя на стол, а потом взял её за руку.
-
-„Die Tür ist offen“, sagte Thea leise.
-= “Дверь открыта”, — тихо сказала Теа.
-
-„Ich habe vor dem halben Kuratorium gesagt, dass ich um dich werbe“, sagte Hagen.
-= “Я перед половиной кураториума сказал, что ухаживаю за тобой”, — сказал Хаген.
-„Wer jetzt über den Gang geht, erfährt nichts Neues.“
-= “Кто сейчас идёт по коридору, ничего нового не узнает.”
-Er drehte ihre Hand um und küsste die Innenseite ihres Handgelenks, dort, wo der Puls schlug, und blieb mit den Lippen dort, bis Thea vergaß, dass hinter ihr Leute vorbeigingen.
-= Он повернул её руку и поцеловал внутреннюю сторону запястья, там, где бился пульс, и не отрывал губ, пока Теа не забыла, что у неё за спиной ходят люди.
-Sie strich ihm mit der freien Hand durch das Haar an der Schläfe, wo es grau wurde, und er schloss die Augen und lehnte den Kopf gegen ihre Hand.
-= Свободной рукой она провела по его волосам на виске, где они седели, и он закрыл глаза и прислонился головой к её ладони.
-
-Es klopfte an den offenen Türrahmen.
-= В открытый дверной косяк постучали.
-Leander stand dort, mit dem Rucksack über der Schulter und einer Mappe in der Hand, und als er sah, dass Hagen Theas Hand hielt, blieb er stehen und wollte offenbar wieder gehen.
-= Там стоял Леандер с рюкзаком на плече и папкой в руке, и, увидев, что Хаген держит Тею за руку, он остановился и, видимо, хотел уйти.
-Hagen ließ Theas Hand los, ohne Eile, und ging zurück hinter den Schreibtisch, und dann kam Leander doch herein.
-= Хаген не спеша отпустил руку Теи и вернулся за стол, и тогда Леандер всё-таки вошёл.
-
-„Herr Professor“, sagte er.
-= “Господин профессор”, — сказал он.
-„Haben Sie fünf Minuten?“
-= “У вас есть пять минут?”
-
-„Ausgerechnet für Sie?“, fragte Hagen.
-= “Именно для вас?” — спросил Хаген.
-
-„Ja, für mich.“
-= “Да, для меня.”
-Leander legte die Mappe auf den Schreibtisch, neben Theas Entwurf.
-= Леандер положил папку на стол рядом с черновиком Теи.
-„Professor Roloff hat mir gestern geschrieben, dass sie meine Bachelorarbeit nicht weiter betreut.
-= “Профессор Ролофф написала мне вчера, что больше не будет руководить моей бакалаврской работой.
-Sie hat keinen Grund genannt.
-= Причину она не назвала.
-Ich brauche bis Freitag einen neuen Betreuer, sonst verliere ich das Semester.
-= До пятницы мне нужен новый руководитель, иначе я теряю семестр.
-Die Arbeit ist die Bahn von 812407.
-= Работа — орбита 812407.
-Ich frage Sie, weil Sie der Einzige am Institut sind, der die Bahn nachgerechnet hat.“
-= Я прошу вас, потому что вы единственный в институте, кто пересчитывал эту орбиту.”
-
-Hagen sah ihn an.
-= Хаген смотрел на него.
-Er sah ihn so lange an, dass Thea anfing, die Sekunden zu zählen, und bei acht sagte Leander leise und gerade: „Ich weiß, dass Sie mich hassen.
-= Он смотрел на него так долго, что Теа начала считать секунды, и на восьмой Леандер сказал тихо и прямо: “Я знаю, что вы меня ненавидите.
-Ich frage trotzdem.
-= Я всё равно прошу.
-Es gibt keinen anderen.“
-= Другого нет.”
-
-„Ich hasse Sie nicht“, sagte Hagen.
-= “Я вас не ненавижу”, — сказал Хаген.
+Hagen sah ihn so lange an, dass Thea anfing, die Sekunden zu zählen.
+= Хаген смотрел на него так долго, что Теа начала считать секунды.
+„Ich hasse Sie nicht“, sagte er bei acht.
+= “Я вас не ненавижу”, — сказал он на восьмой.
 „Ich habe im Juni Ihre Bahn nachgerechnet, an drei Abenden, weil ich wissen wollte, ob ein Student, der nachts Leute aus Altbauten trägt, sauber rechnen kann.
-= “В июне я три вечера пересчитывал вашу орбиту, потому что хотел знать, может ли студент, который по ночам выносит людей из старых домов, чисто считать.
+= “В июне я пересчитал вашу орбиту — три вечера подряд, потому что хотел знать, умеет ли аккуратно считать студент, который по ночам выносит людей из старых домов.
 Sie ist richtig.
-= Она верна.
+= Она верная.
 Mehr brauche ich für eine Arbeit nicht.“
 = Больше мне для работы ничего не нужно.”
-Er zog die Mappe zu sich herüber und schlug sie auf.
-= Он подтянул папку к себе и раскрыл её.
-„Freitag um neun.
-= “В пятницу в девять.
-Bringen Sie die Fehlerrechnung mit, die fehlt nämlich.
-= Принесите расчёт погрешностей, его как раз не хватает.
-Und noch etwas, Herr Voss.
-= И ещё одно, господин Фосс.
-Ich werde Sie nicht schonen.
-= Поблажек я вам не дам.
-Ich habe Frau Lindner auch nicht geschont.“
-= Фрау Линднер я тоже не давал.”
+Er zog die Mappe zu sich herüber.
+= Он придвинул папку к себе.
+„Freitag um neun, und bringen Sie die Fehlerrechnung mit, die fehlt nämlich.
+= “В пятницу в девять, и принесите расчёт погрешностей — его как раз не хватает.
+Ich werde Sie nicht schonen, Herr Voss.
+= Щадить я вас не буду, господин Фосс.
+Frau Lindner habe ich auch nicht geschont.“
+= Госпожу Линднер я тоже не щадил.”
 
-„Ich weiß“, sagte Leander.
-= “Я знаю”, — сказал Леандер.
-„Ich habe neben ihr gesessen.“
-= “Я сидел рядом с ней.”
+„Ich weiß, ich habe neben ihr gesessen“, sagte Leander.
+= “Знаю, я сидел рядом с ней”, — сказал Леандер.
+Er nickte Hagen zu und dann Thea, und an der Tür sah Thea, wie seine Hand am Rucksackgurt zitterte, und dann hörte sie ihn auf dem Gang einmal tief Luft holen und sehr schnell davongehen.
+= Он кивнул Хагену, потом Тее, и у двери Теа увидела, как дрожит его рука на лямке рюкзака, а потом услышала, как он в коридоре глубоко вдохнул и очень быстро ушёл.
 
-Er nahm die Mappe nicht wieder mit.
-= Папку он обратно не взял.
-Er nickte Hagen zu und dann Thea, und Thea sah, dass seine Hand am Rucksackgurt zitterte, und dann war er draußen, und auf dem Gang hörte sie, wie er einmal tief Luft holte und dann sehr schnell davonging.
-= Он кивнул Хагену, потом Тее, и Теа увидела, что его рука на лямке рюкзака дрожит, а потом он вышел, и в коридоре она услышала, как он глубоко вдохнул и очень быстро ушёл.
-
-Hagen sah auf die offene Mappe.
-= Хаген смотрел в открытую папку.
-„Er hat Angst“, sagte er.
-= “Он боится”, — сказал он.
-„Nicht vor mir.
-= “Не меня.
-Vor dem, was passiert, wenn er es diesmal richtig macht und es trotzdem nicht reicht.“
-= А того, что будет, если на этот раз он сделает всё правильно и этого всё равно не хватит.”
+„Er hat Angst“, sagte Hagen.
+= “Он боится”, — сказал Хаген.
+„Vor dem, was passiert, wenn er es diesmal richtig macht und es trotzdem nicht reicht.“
+= “Того, что будет, если он на этот раз всё сделает правильно, а этого всё равно не хватит.”
 
 „Warum hast du Ja gesagt?“
 = “Почему ты согласился?”
 
-„Weil seine Bahn richtig ist“, sagte Hagen.
-= “Потому что его орбита верна”, — сказал Хаген.
-Er sah sie an, und dann, leiser, nur für sie, obwohl die Tür offen war: „Und weil du ihn ansiehst, als wärst du noch nicht fertig mit ihm.
-= Он посмотрел на неё, а потом тише, только для неё, хотя дверь была открыта: “И потому что ты смотришь на него так, будто ещё не закончила с ним.
+„Weil seine Bahn richtig ist.“
+= “Потому что его орбита верная.”
+Er schlug die Mappe auf, und dann sah er sie über den Rand hinweg an.
+= Он раскрыл папку и посмотрел на неё поверх края.
+„Und weil du ihm gestern ein Sofa unters Dach gebracht hast.
+= “И потому что вчера ты притащила ему диван под самую крышу.
 Ich will wissen, mit wem ich es zu tun habe.“
 = Я хочу знать, с кем имею дело.”
 
-# Szene 3
-Am Dienstagabend um halb sieben ging Thea durch die Gasse hinter der Kirche, weil sie Leander die Mappe bringen wollte, die er in Zimmer 314 gelassen hatte und die Hagen ihr mit zwanzig roten Anmerkungen zurückgegeben hatte.
-= Во вторник в половине седьмого вечера Теа шла по переулку за церковью, потому что хотела отнести Леандеру папку, которую он оставил в комнате 314 и которую Хаген вернул ей с двадцатью красными пометками.
-+ zurückgegeben = вернул (zurückgeben)
-Vor der Apotheke stand ein schwarzer Wagen mit laufendem Motor, so lang, dass er die halbe Gasse ausfüllte, und ein Fahrer in dunklem Anzug hielt die hintere Tür auf.
-= Перед аптекой стоял чёрный автомобиль с работающим мотором, такой длинный, что занимал пол-переулка, а водитель в тёмном костюме держал открытой заднюю дверь.
+„Das Sofa haben Bas und er getragen, ich habe nur gesagt, wie.“
+= “Диван несли Бас и он, я только говорила, как.”
 
-Aus dem Fond stieg eine Frau in einem cremefarbenen Mantel, mit dunklen Locken, in denen das erste Grau so gleichmäßig verteilt war, als hätte ein Friseur es dort hingesetzt, und mit grünen Augen, die Thea kannte, weil sie im August eine Nacht lang in ein Paar davon gesehen hatte.
-= С заднего сиденья вышла женщина в кремовом пальто, с тёмными кудрями, в которых первая седина была распределена так ровно, будто её туда положил парикмахер, и с зелёными глазами, которые Теа знала, потому что в августе целую ночь смотрела в такие же.
-Die Frau sah an der Apotheke hinauf, zu dem kleinen Fenster unter dem Dach, auf dessen Brett drei Blumentöpfe mit kahlen Zweigen standen, und ihr Mund wurde schmal.
-= Женщина посмотрела вверх по фасаду аптеки, на маленькое окошко под крышей, на подоконнике которого стояли три цветочных горшка с голыми веточками, и её губы сжались в тонкую линию.
+„Genau das meine ich“, sagte Hagen.
+= “Именно об этом я и говорю”, — сказал Хаген.
+„Lass mir die Mappe bis fünf, dann hat er bis Freitag genug zu tun.“
+= “Оставь мне папку до пяти, тогда ему до пятницы будет чем заняться.”
 
-Dann drehte sie sich um und sah Thea.
-= Потом она обернулась и увидела Тею.
-Sie sah die Mappe in Theas Hand und dann Theas Gesicht, und Thea sah, dass Charlotte Voss genau wusste, wer sie war.
-= Она увидела папку в руке Теи, а потом лицо Теи, и Теа поняла, что Шарлотта Фосс точно знает, кто она.
+„Ich bringe sie ihm heute Abend“, sagte Thea.
+= “Я отнесу её ему сегодня вечером”, — сказала Теа.
 
-„Frau Lindner“, sagte die Ministerin.
-= “Фрау Линднер”, — сказала министр.
-„Wie praktisch.
-= “Как удобно.
-Ich wollte ohnehin mit Ihnen sprechen, nicht mit ihm.“
+Hagen sagte nichts dazu, aber um fünf, als sie die Mappe abholte, hielt er sie einen Moment länger fest, als nötig gewesen wäre, bevor er sie losließ.
+= Хаген ничего на это не сказал, но в пять, когда она пришла за папкой, он задержал её в руке на мгновение дольше, чем было нужно, прежде чем отпустить.
+
+# Szene 5
+Um halb sieben ging Thea durch die Gasse hinter der Kirche und trug die Mappe unter dem Arm, in der jetzt zwanzig rote Anmerkungen standen, und Selin ließ gerade das Gitter vor der Apotheke herunter.
+= В половине седьмого Теа шла по переулку за церковью, неся под мышкой папку, в которой теперь стояло двадцать красных пометок, а Селин как раз опускала решётку перед аптекой.
+In dem Moment, als Thea die Hand hob, um ihr zu winken, hielt hinter ihr ein schwarzer Wagen, und ein Fahrer stieg aus und öffnete die hintere Tür.
+= В тот момент, когда Теа подняла руку, чтобы помахать ей, у неё за спиной остановилась чёрная машина, водитель вышел и открыл заднюю дверь.
+
+Die Frau, die ausstieg, trug einen grauen Wollmantel und keine Handschuhe, und Thea kannte ihr Gesicht von Wahlplakaten und aus den Nachrichten.
+= Женщина, которая вышла, была в сером шерстяном пальто и без перчаток, и её лицо Теа знала по предвыборным плакатам и по новостям.
+Charlotte Voss sah zu dem Fenster unter dem Dach hinauf, hinter dem kein Licht brannte, und dann sah sie Thea an.
+= Шарлотта Фосс посмотрела вверх на окно под крышей, за которым не горел свет, а потом посмотрела на Тею.
+„Frau Lindner“, sagte sie.
+= “Госпожа Линднер”, — сказала она.
+„Das trifft sich gut.
+= “Удачно получилось.
+Ich wollte ohnehin mit Ihnen sprechen und nicht mit ihm.“
 = Я всё равно хотела поговорить с вами, а не с ним.”
