@@ -2,7 +2,7 @@
 
 Приложение для немецкого: тексты с переводом по тапу, задания, тренажёры, интерактивные истории.
 
-Открыть: https://lernzimmer-opal.vercel.app (Vercel, проект anna-d17b/lernzimmer). Старая версия: https://blumsberry.github.io/lernzimmer/
+Открыть: https://lernzimmer-opal.vercel.app (Vercel, проект anna-d17b/lernzimmer). Старый адрес https://blumsberry.github.io/lernzimmer/ только переадресует сюда.
 
 ## Устройство
 
@@ -12,7 +12,9 @@
   (`/api/register`, `/api/sync`, `/api/me`), сводка выборов для Claude (`/api/admin`, только через защищённый адрес выкладки).
 - `web/` — приложение: Vue 3 + TypeScript, Vite, vue-router, Pinia, PWA (работает без интернета, синхронизирует прогресс).
 - `vercel.json` — Vercel собирает `npm run build` и выкладывает `dist/` и `api/` при каждом пуше в main.
-- `index.html`, `sw.js` и иконки в корне, `src/build/` — старая версия для GitHub Pages (на время переезда).
+- `index.html`, `sw.js` в корне — переадресация со старого адреса на GitHub Pages (старая версия выключена 20.12.2026);
+  `src/build/` — проверка глав (check.py, checkex.py) и deploy.py.
+- Главы можно публиковать и без git — через коннектор Claude «Lernzimmer» (`/api/mcp`).
 
 ## Команды
 
