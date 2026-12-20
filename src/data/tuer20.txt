@@ -266,8 +266,8 @@ Beim zweiten Mal hatte er im Aufwachen gesagt, sie solle mit dem Asteroiden zu H
 = “Введение слишком длинное”, — сказал Хаген.
 „Die Leute, die das lesen, wissen, was ein Asteroid ist.
 = “Люди, которые это читают, знают, что такое астероид.
-Fangen Sie mit der Platte an.
-= Начните с пластинки.
+Fang mit der Platte an.
+= Начни с пластинки.
 Achtzehnter September neunzehnhundertachtundsiebzig, vierzig Minuten Belichtung, ein Strich an einer Stelle, an der niemand gesucht hat.
 = Восемнадцатое сентября тысяча девятьсот семьдесят восьмого, сорок минут выдержки, штрих там, где никто не искал.
 Das will man lesen.“
@@ -276,8 +276,8 @@ Das will man lesen.“
 „Das ist Wilhelms Teil.“
 = “Это часть Вильгельма.”
 
-„Dann fangen Sie mit Wilhelm an.“
-= “Тогда начните с Вильгельма.”
+„Dann fang mit Wilhelm an.“
+= “Тогда начни с Вильгельма.”
 
 Thea schrieb es sich auf den Rand.
 = Теа записала это на полях.
@@ -311,10 +311,29 @@ Er hatte es gesagt, ohne die Stimme zu senken, obwohl die Tür offen war, und au
 „Das gilt auch für das, was mir peinlich ist.“
 = “Это касается и того, за что мне стыдно.”
 
+Er stand auf, kam um den Schreibtisch herum und setzte sich vor ihr auf die Kante, so nah, dass seine Knie ihre berührten.
+= Он встал, обошёл стол и сел на край прямо перед ней, так близко, что его колени касались её колен.
+Er nahm ihr den Entwurf vom Schoß, legte ihn hinter sich auf den Tisch und nahm dann ihre Hand.
+= Он забрал у неё с колен черновик, положил его позади себя на стол, а потом взял её за руку.
+
+„Die Tür ist offen“, sagte Thea leise.
+= “Дверь открыта”, — тихо сказала Теа.
+
+„Ich habe vor dem halben Kuratorium gesagt, dass ich um dich werbe“, sagte Hagen.
+= “Я перед половиной кураториума сказал, что ухаживаю за тобой”, — сказал Хаген.
+„Wer jetzt über den Gang geht, erfährt nichts Neues.“
+= “Кто сейчас идёт по коридору, ничего нового не узнает.”
+Er drehte ihre Hand um und küsste die Innenseite ihres Handgelenks, dort, wo der Puls schlug, und blieb mit den Lippen dort, bis Thea vergaß, dass hinter ihr Leute vorbeigingen.
+= Он повернул её руку и поцеловал внутреннюю сторону запястья, там, где бился пульс, и не отрывал губ, пока Теа не забыла, что у неё за спиной ходят люди.
+Sie strich ihm mit der freien Hand durch das Haar an der Schläfe, wo es grau wurde, und er schloss die Augen und lehnte den Kopf gegen ihre Hand.
+= Свободной рукой она провела по его волосам на виске, где они седели, и он закрыл глаза и прислонился головой к её ладони.
+
 Es klopfte an den offenen Türrahmen.
 = В открытый дверной косяк постучали.
-Leander stand dort, mit dem Rucksack über der Schulter und einer Mappe in der Hand, und als er Thea sah, blieb er stehen und wollte offenbar wieder gehen, und dann kam er doch herein.
-= Там стоял Леандер с рюкзаком на плече и папкой в руке, и, увидев Тею, он остановился и, видимо, хотел уйти, но потом всё-таки вошёл.
+Leander stand dort, mit dem Rucksack über der Schulter und einer Mappe in der Hand, und als er sah, dass Hagen Theas Hand hielt, blieb er stehen und wollte offenbar wieder gehen.
+= Там стоял Леандер с рюкзаком на плече и папкой в руке, и, увидев, что Хаген держит Тею за руку, он остановился и, видимо, хотел уйти.
+Hagen ließ Theas Hand los, ohne Eile, und ging zurück hinter den Schreibtisch, und dann kam Leander doch herein.
+= Хаген не спеша отпустил руку Теи и вернулся за стол, и тогда Леандер всё-таки вошёл.
 
 „Herr Professor“, sagte er.
 = “Господин профессор”, — сказал он.
@@ -393,8 +412,8 @@ Vor dem, was passiert, wenn er es diesmal richtig macht und es trotzdem nicht re
 
 „Weil seine Bahn richtig ist“, sagte Hagen.
 = “Потому что его орбита верна”, — сказал Хаген.
-Er sah sie an, und dann, leiser, nur für sie, obwohl die Tür offen war: „Und weil Sie ihn ansehen, als wären Sie noch nicht fertig mit ihm.
-= Он посмотрел на неё, а потом тише, только для неё, хотя дверь была открыта: “И потому что вы смотрите на него так, будто ещё не закончили с ним.
+Er sah sie an, und dann, leiser, nur für sie, obwohl die Tür offen war: „Und weil du ihn ansiehst, als wärst du noch nicht fertig mit ihm.
+= Он посмотрел на неё, а потом тише, только для неё, хотя дверь была открыта: “И потому что ты смотришь на него так, будто ещё не закончила с ним.
 Ich will wissen, mit wem ich es zu tun habe.“
 = Я хочу знать, с кем имею дело.”
 
