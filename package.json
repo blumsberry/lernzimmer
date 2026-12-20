@@ -11,16 +11,18 @@
     "content": "node scripts/content.ts",
     "dev": "vite",
     "api:local": "tsx scripts/local-api.ts",
-    "build": "node scripts/db-sync.ts && vue-tsc -b && vite build",
+    "build": "tsx scripts/db-sync.ts && vue-tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "vue-tsc -b"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@neondatabase/serverless": "^1.2.2",
     "pinia": "^4.1.1",
     "qrcode": "^1.5.4",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.6"
+    "vue-router": "^5.7.6",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.3",

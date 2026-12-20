@@ -36,6 +36,13 @@ const TYPES: Record<string, string> = {
 const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url ?? "/", `http://${req.headers.host ?? "localhost"}`)
+    // те же переписывания адресов, что в vercel.json
+    const wk = url.pathname.match(/^\/\.well-known\/oauth-(protected-resource|authorization-server)(\/api\/mcp)?$/)
+    const oa = url.pathname.match(/^\/oauth\/(register|authorize|token)$/)
+    if (wk || oa) {
+      url.searchParams.set("op", wk ? (wk[1] === "protected-resource" ? "resource" : "issuer") : oa![1]!)
+      url.pathname = "/api/oauth"
+    }
     if (url.pathname.startsWith("/api/")) {
       const h = routes[url.pathname.slice(5)]
       if (!h) { res.writeHead(404).end(); return }

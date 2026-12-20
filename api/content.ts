@@ -17,7 +17,9 @@ export default {
     const q = db()
     if (part === "meta") {
       const [texts, parts, ver] = await Promise.all([
-        q("SELECT meta, hash FROM lz_texts ORDER BY pos"),
+        // серии — в порядке первой главы серии, главы внутри серии — по номеру
+        q(`SELECT meta, hash FROM lz_texts t
+           ORDER BY (SELECT min(s.pos) FROM lz_texts s WHERE s.meta->>'series' = t.meta->>'series'), (t.meta->>'num')::int, t.id`),
         q("SELECT key, hash FROM lz_content"),
         q("SELECT data FROM lz_content WHERE key = 'version'"),
       ])
@@ -27,7 +29,7 @@ export default {
         version: v.version ?? "", built: v.built ?? "",
         gloss: hashes.gloss ?? "", vocab: hashes.vocab ?? "",
         texts: texts.map(r => ({ ...(r.meta as object), h: String(r.hash) })),
-      }, { cache: "public, max-age=0, s-maxage=10, stale-while-revalidate=60" })
+      }, { cache: "no-cache", headers: { "Vercel-CDN-Cache-Control": "max-age=5" } })
     }
     if (part !== "gloss" && part !== "vocab") return fail(400, "part")
     const rows = await q("SELECT hash, data FROM lz_content WHERE key = $1", [part])

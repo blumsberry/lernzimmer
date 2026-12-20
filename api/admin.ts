@@ -21,8 +21,14 @@ export default {
     if (!allowed(request)) return fail(404, "not found")
     const q = db()
     const what = new URL(request.url).searchParams.get("what") ?? "choices"
+    if (what === "owner") {
+      // назначить владелицу (может публиковать главы через коннектор): ?what=owner&id=<uuid>
+      const id = new URL(request.url).searchParams.get("id") ?? ""
+      const rows = await q("UPDATE lz_users SET role = 'owner' WHERE id::text = $1 RETURNING id, name, role", [id])
+      return json({ updated: rows })
+    }
     if (what === "users") {
-      const rows = await q(`SELECT u.id, u.name, u.created_at, u.seen_at,
+      const rows = await q(`SELECT u.id, u.name, u.role, u.created_at, u.seen_at,
           (SELECT json_object_agg(p.key, json_build_object('rev', p.rev, 'at', p.updated_at)) FROM lz_progress p WHERE p.user_id = u.id) AS docs
         FROM lz_users u ORDER BY u.seen_at DESC`)
       return json({ users: rows })

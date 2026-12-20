@@ -47,7 +47,7 @@ export default defineConfig({
         // оболочка приложения — заранее; контент из API — по мере загрузки (главы докачиваются сами)
         globPatterns: ["**/*.{js,css,html,woff2,png,webmanifest}"],
         navigateFallback: "index.html",
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/oauth\//, /^\/\.well-known\//],
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
