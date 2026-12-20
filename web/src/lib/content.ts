@@ -1,24 +1,46 @@
-/* Контент приложения. Список текстов — сразу, словарики — до запуска, сами тексты — по требованию. */
+/*
+ * Контент приложения приходит из API (база Neon), а не лежит в файлах сайта.
+ *  - список текстов (meta) — всегда свежий, без сети берётся из кэша service worker;
+ *  - глоссарий, словарь тренажёра и главы — по меткам версий (h), кэшируются навсегда;
+ *  - после запуска все главы тихо докачиваются в кэш, чтобы читать без интернета.
+ */
 import { shallowReactive } from "vue"
-import metaJson from "@/content/meta.json"
-import type { Gloss, Meta, Text, TextMeta, VocabFile } from "@/types/content"
+import type { ApiMeta, Gloss, Text, TextMeta, VocabFile } from "@/types/content"
 
-export const META = metaJson as Meta
+export let META: ApiMeta = { version: "", built: "", gloss: "", vocab: "", texts: [] }
 
 let gloss: Gloss | null = null
 let vocab: VocabFile | null = null
 
-/** Загрузить глоссарий и словарь тренажёра (вызывается один раз до монтирования приложения). */
+export class ContentError extends Error {}
+
+async function getJson<T>(url: string): Promise<T> {
+  let res: Response
+  try {
+    res = await fetch(url)
+  } catch {
+    throw new ContentError("offline")
+  }
+  if (!res.ok) throw new ContentError(`HTTP ${res.status}`)
+  return (await res.json()) as T
+}
+
+const textUrl = (t: TextMeta) => `/api/text?id=${encodeURIComponent(t.id)}&h=${t.h ?? ""}`
+
+/** Загрузить список текстов, глоссарий и словарь (до монтирования приложения). */
 export async function initContent(): Promise<void> {
-  const [g, v] = await Promise.all([import("@/content/gloss.json"), import("@/content/vocab.json")])
-  gloss = g.default as Gloss
-  vocab = v.default as VocabFile
+  META = await getJson<ApiMeta>("/api/content?part=meta")
+  const [g, v] = await Promise.all([
+    getJson<Gloss>(`/api/content?part=gloss&h=${META.gloss}`),
+    getJson<VocabFile>(`/api/content?part=vocab&h=${META.vocab}`),
+  ])
+  gloss = g
+  vocab = v
 }
 
 export const GLOSS = (): Gloss => gloss!
 export const VOCAB = (): VocabFile => vocab!
 
-const loaders = import.meta.glob<{ default: Text }>("../content/texts/*.json")
 const cache = shallowReactive(new Map<string, Text>())
 
 export const textMeta = (id: string): TextMeta | undefined => META.texts.find(t => t.id === id)
@@ -27,11 +49,28 @@ export const cachedText = (id: string): Text | undefined => cache.get(id)
 export async function loadText(id: string): Promise<Text | null> {
   const hit = cache.get(id)
   if (hit) return hit
-  const load = loaders[`../content/texts/${id}.json`]
-  if (!load) return null
-  const t = (await load()).default
-  cache.set(id, t)
-  return t
+  const m = textMeta(id)
+  if (!m) return null
+  try {
+    const t = await getJson<Text>(textUrl(m))
+    cache.set(id, t)
+    return t
+  } catch {
+    return null
+  }
+}
+
+/** Докачать все главы в кэш (для чтения без интернета). Идёт по одной, когда браузер свободен. */
+export function prefetchAll(): void {
+  if (!navigator.onLine) return
+  const queue = [...META.texts]
+  const idle = (fn: () => void) => ("requestIdleCallback" in window ? window.requestIdleCallback(fn, { timeout: 4000 }) : setTimeout(fn, 300))
+  const next = () => {
+    const t = queue.shift()
+    if (!t || !navigator.onLine) return
+    fetch(textUrl(t)).then(r => (r.ok ? r.arrayBuffer() : null), () => null).finally(() => idle(next))
+  }
+  setTimeout(() => idle(next), 3000)
 }
 
 /** Соседняя глава той же серии (d = -1 / +1). */

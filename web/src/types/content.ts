@@ -78,12 +78,21 @@ export interface TextMeta {
   exN: number
   noex?: boolean
   words?: WordList[]
+  /** Метка версии главы (для кэша) — приходит из API */
+  h?: string
 }
 
 export interface Meta {
   version: string
   built: string
   texts: TextMeta[]
+}
+
+/** Ответ GET /api/content?part=meta */
+export interface ApiMeta extends Meta {
+  /** Метки версий глоссария и словаря тренажёра */
+  gloss: string
+  vocab: string
 }
 
 export interface Gloss {
@@ -118,5 +127,6 @@ export interface Seed {
 }
 
 export interface VocabFile extends Vocab {
-  seed: Seed
+  /** Стартовый прогресс из старого тренажёра (больше не раздаётся через API) */
+  seed?: Seed
 }

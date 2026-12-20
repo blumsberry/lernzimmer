@@ -3,8 +3,8 @@ import vue from "@vitejs/plugin-vue"
 import { defineConfig } from "vite"
 import { VitePWA } from "vite-plugin-pwa"
 
-// Приложение лежит в web/, контент собирается в web/src/content скриптом scripts/content.ts,
-// готовый сайт — в dist/ (его и выкладывает Vercel).
+// Приложение лежит в web/, готовый сайт — в dist/ (его и выкладывает Vercel вместе с функциями из api/).
+// Контент приходит из API (база Neon), в сборку он не попадает.
 export default defineConfig({
   root: "web",
   json: { stringify: true },
@@ -12,6 +12,10 @@ export default defineConfig({
     outDir: "../dist",
     emptyOutDir: true,
     chunkSizeWarningLimit: 1500,
+  },
+  server: {
+    // локально API отдаёт scripts/local-api.ts (PGlite вместо Neon): npm run api:local
+    proxy: { "/api": "http://localhost:4174" },
   },
   resolve: {
     alias: { "@": fileURLToPath(new URL("./web/src", import.meta.url)) },
@@ -40,11 +44,25 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // всё приложение, включая все тексты, доступно без интернета
+        // оболочка приложения — заранее; контент из API — по мере загрузки (главы докачиваются сами)
         globPatterns: ["**/*.{js,css,html,woff2,png,webmanifest}"],
-        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: "index.html",
+        navigateFallbackDenylist: [/^\/api\//],
         cleanupOutdatedCaches: true,
+        runtimeCaching: [
+          {
+            // список текстов: свежий из сети, без сети — из кэша
+            urlPattern: ({ url }) => url.pathname === "/api/content" && !url.searchParams.has("h"),
+            handler: "NetworkFirst",
+            options: { cacheName: "lz-meta", networkTimeoutSeconds: 4, expiration: { maxEntries: 4 } },
+          },
+          {
+            // глоссарий, словарь и главы с меткой версии не меняются — берём из кэша
+            urlPattern: ({ url }) => (url.pathname === "/api/text" || url.pathname === "/api/content") && url.searchParams.has("h"),
+            handler: "CacheFirst",
+            options: { cacheName: "lz-content", expiration: { maxEntries: 300 }, cacheableResponse: { statuses: [200] } },
+          },
+        ],
       },
     }),
   ],

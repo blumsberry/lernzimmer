@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue"
 import Mascot from "@/components/Mascot.vue"
+import SyncCard from "@/components/SyncCard.vue"
 import { backupObj, decodeBackup, downloadBackup, encodeBackup, restore } from "@/lib/backup"
 import { META } from "@/lib/content"
 import { checkUpdate } from "@/lib/pwa"
@@ -49,6 +50,8 @@ function pasteCode() {
   <button class="back" @click="toggleSettings()">‹ Назад</button>
   <h2>⚙️ Настройки</h2>
 
+  <SyncCard />
+
   <div class="card">
     <h3>🎨 Оформление</h3>
     <div class="opt">
@@ -83,7 +86,7 @@ function pasteCode() {
   </div>
 
   <div class="card">
-    <h3>💾 Прогресс</h3>
+    <h3>💾 Копия прогресса</h3>
     <p class="small">{{ STORAGE_OK ? "✅ Прогресс сохраняется в этом браузере." : "⚠️ Браузер не даёт сохранять прогресс. Открой приложение в Chrome." }}</p>
     <div class="row">
       <button class="btn sm" @click="exportFile">⬇️ Сохранить копию</button>

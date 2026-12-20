@@ -59,9 +59,9 @@ export const useVocab = defineStore("vocab", () => {
   const vset = reactive<VSettings>({ ...DEF_V, ...LS.get<Partial<VSettings>>("vset", {}) })
   const drills = ref<Drills>({ ...DR0(), ...LS.get<Partial<Drills>>("drills", {}) })
   const storedProg = LS.get<Record<string, CardState> | null>("vprog", null)
-  const prog = ref<Record<string, CardState>>(storedProg ?? { ...V.seed.prog })
-  if (storedProg === null) {
-    // первый запуск: прогресс из прежнего тренажёра «Kamyanowa Wortschatz»
+  const prog = ref<Record<string, CardState>>(storedProg ?? { ...(V.seed?.prog ?? {}) })
+  if (storedProg === null && V.seed) {
+    // первый запуск: прогресс из прежнего тренажёра «Kamyanowa Wortschatz» (если он есть в данных)
     const sd = V.seed.drills as Record<string, unknown>
     for (const k in sd) {
       const cur = drills.value[k as DrillType]
@@ -227,6 +227,15 @@ export const useVocab = defineStore("vocab", () => {
   function toggleLesson(l: number) { vset.off = vset.off.includes(l) ? vset.off.filter(x => x !== l) : vset.off.concat(l); saveV() }
   function setV<K extends keyof VSettings>(k: K, v: VSettings[K]) { vset[k] = v; saveV() }
 
+  /** Данные из облака: без сброса текущего урока. */
+  function applySynced(o: { vprog?: Record<string, CardState>; vset?: Partial<VSettings>; drills?: Partial<Drills>; words?: Record<string, CustomWord> }) {
+    if (o.vprog) prog.value = o.vprog
+    if (o.vset) Object.assign(vset, DEF_V, o.vset)
+    if (o.drills) drills.value = { ...DR0(), ...o.drills }
+    if (o.words) custom.value = o.words
+    saveV()
+  }
+
   function replace(o: { vprog?: Record<string, CardState>; vset?: Partial<VSettings>; drills?: Partial<Drills>; words?: Record<string, CustomWord> }) {
     if (o.vprog) prog.value = o.vprog
     if (o.vset) Object.assign(vset, DEF_V, o.vset)
@@ -239,6 +248,6 @@ export const useVocab = defineStore("vocab", () => {
   return {
     BASE, LESSON_NAMES, CARDS, BY_ID, LESSONS, NOUN1, PLUR, custom, vset, drills, prog, saveV,
     st, isOn, isNew, isDue, activeCards, unknownToday, check, ss, startSession, answerCard, revealCard, dunno, endSession,
-    addWord, hasWord, removeWord, toggleLesson, setV, replace,
+    addWord, hasWord, removeWord, toggleLesson, setV, replace, applySynced,
   }
 })

@@ -1,9 +1,10 @@
 /*
  * Сборка контента Lernzimmer: src/data/* → web/src/content/*.json
  *
- *   node scripts/content.ts            собрать JSON для приложения
- *   node scripts/content.ts --check    только проверить, что все файлы читаются
+ *   node scripts/content.ts            проверить, что все файлы читаются (то же, что --check)
+ *   node scripts/content.ts --out DIR  записать JSON в папку (для отладки; приложение берёт контент из API)
  *   node scripts/content.ts --dump F   записать всё в один JSON (для сверки со старой сборкой)
+ * В базу контент заливает scripts/db-sync.ts (при сборке на Vercel).
  *
  * Форматы файлов (те же, что у старого src/build/build.py):
  *   Тексты:      '@ Серия | Название', '# Сцена', строка DE, '= RU', '+ фраза = перевод'
@@ -28,7 +29,7 @@ const argVal = (k: string): string | undefined => {
   return i >= 0 ? args[i + 1] : undefined
 }
 const DATA = path.resolve(argVal('--data') ?? path.join(ROOT, 'src', 'data'))
-const OUT = path.resolve(argVal('--out') ?? path.join(ROOT, 'web', 'src', 'content'))
+const OUT = argVal('--out') ? path.resolve(argVal('--out')!) : null
 
 class ContentError extends Error {}
 const fail = (file: string, line: number, msg: string): never => {
@@ -237,7 +238,7 @@ function main() {
     const { seed, ...v } = vocab
     fs.writeFileSync(dump, JSON.stringify({ texts, gloss, vocab: v, seed }))
   }
-  if (!args.includes('--check')) {
+  if (OUT) {
     fs.rmSync(OUT, { recursive: true, force: true })
     fs.mkdirSync(path.join(OUT, 'texts'), { recursive: true })
     const w = (name: string, data: unknown) => fs.writeFileSync(path.join(OUT, name), JSON.stringify(data))

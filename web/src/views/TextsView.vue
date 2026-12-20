@@ -1,7 +1,9 @@
 <script setup lang="ts">
-import { computed } from "vue"
+import { computed, ref } from "vue"
 import Mascot from "@/components/Mascot.vue"
 import { textMeta, textsBySeries } from "@/lib/content"
+import { LS } from "@/lib/storage"
+import { setName, sync } from "@/lib/sync"
 import { greet, plural } from "@/lib/util"
 import { useReading } from "@/stores/reading"
 
@@ -10,6 +12,16 @@ const series = textsBySeries()
 const last = computed(() => (reading.read.last ? textMeta(reading.read.last.id) : undefined))
 const shortTitle = (t: string) => t.replace(/^Folge \d+:\s*/, "")
 const pct = (d: number, n: number) => Math.round((100 * d) / n) + "%"
+
+/* Один раз спросить имя — его Claude видит рядом с выборами в историях. */
+const nameAsked = ref(LS.get("ui.nameAsked", false))
+const askName = computed(() => !nameAsked.value && !!sync.user && !sync.user.name)
+const newName = ref("")
+function closeAsk() { nameAsked.value = true; LS.set("ui.nameAsked", true) }
+async function saveName() {
+  if (!newName.value.trim()) return
+  try { await setName(newName.value.trim()); closeAsk() } catch { /* без сети — спросим позже */ }
+}
 </script>
 
 <template>
@@ -18,6 +30,16 @@ const pct = (d: number, n: number) => Math.round((100 * d) / n) + "%"
     <div>
       <b>{{ greet() }}</b>
       <div class="small muted">Тапни по слову — перевод слова. Два быстрых тапа — перевод всего предложения.</div>
+    </div>
+  </div>
+
+  <div v-if="askName" class="card">
+    <b>☁️ Прогресс теперь хранится в облаке</b>
+    <div class="small">Он одинаковый на всех устройствах (подключить другое — в ⚙️). Как тебя зовут? Это имя Claude увидит рядом с твоими выборами в историях.</div>
+    <div class="row" style="margin-top: 8px; flex-wrap: nowrap">
+      <input v-model="newName" class="field-input" placeholder="Имя" maxlength="60" style="flex: 1; min-width: 0" @keydown.enter="saveName" />
+      <button class="btn sm" @click="saveName">Готово</button>
+      <button class="btn sm ghost" @click="closeAsk">Потом</button>
     </div>
   </div>
 

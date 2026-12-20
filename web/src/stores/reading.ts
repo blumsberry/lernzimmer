@@ -19,20 +19,29 @@ const empty = (): ReadState => ({ last: null, pos: {}, done: {}, seen: {} })
 
 export const useReading = defineStore("reading", () => {
   const read = reactive<ReadState>({ ...empty(), ...LS.get<Partial<ReadState>>("read", {}) })
-  watch(read, v => LS.set("read", v), { deep: true })
+  // сохраняем сразу (flush: "sync"), чтобы синхронизация видела изменения без задержки
+  watch(read, v => LS.set("read", v), { deep: true, flush: "sync" })
 
   function opened(id: string) {
     read.last = { id }
     read.seen[id] = 1
   }
-  const exDone = (id: string): Record<string, boolean> => (read.done[id] ??= {})
+  // важно возвращать реактивные объекты (через read…), а не результат «??=» — иначе изменения не сохранятся
+  function exDone(id: string): Record<string, boolean> {
+    if (!read.done[id]) read.done[id] = {}
+    return read.done[id]!
+  }
   const doneCount = (id: string, exN: number) => {
     const d = read.done[id] ?? {}
     let n = 0
     for (let i = 0; i < exN; i++) if (d[i]) n++
     return n
   }
-  const choices = (id: string): Record<string, string> => ((read.ch ??= {})[id] ??= {})
+  function choices(id: string): Record<string, string> {
+    if (!read.ch) read.ch = {}
+    if (!read.ch[id]) read.ch[id] = {}
+    return read.ch[id]!
+  }
   function choose(id: string, c: string, k: string) { choices(id)[c] = k }
   function unchoose(id: string, c: string) { delete choices(id)[c] }
 

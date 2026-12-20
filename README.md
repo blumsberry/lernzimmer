@@ -7,17 +7,20 @@
 ## Устройство
 
 - `src/data/` — контент: тексты, глоссарии, упражнения, словарь тренажёра (форматы — в `scripts/content.ts`).
-- `scripts/content.ts` — собирает контент в JSON для приложения (`web/src/content/`, в git не хранится).
-- `web/` — приложение: Vue 3 + TypeScript, Vite, vue-router, Pinia, PWA (работает без интернета, обновляется само).
-- `vercel.json` — Vercel собирает `npm run build` и выкладывает `dist/` при каждом пуше в main.
+- `scripts/db-sync.ts` — при сборке на Vercel заливает контент из `src/data` в базу Neon (схема — `db/schema.sql`).
+- `api/` — API на Vercel Functions: контент (`/api/content`, `/api/text`), прогресс по личному ключу
+  (`/api/register`, `/api/sync`, `/api/me`), сводка выборов для Claude (`/api/admin`, только через защищённый адрес выкладки).
+- `web/` — приложение: Vue 3 + TypeScript, Vite, vue-router, Pinia, PWA (работает без интернета, синхронизирует прогресс).
+- `vercel.json` — Vercel собирает `npm run build` и выкладывает `dist/` и `api/` при каждом пуше в main.
 - `index.html`, `sw.js` и иконки в корне, `src/build/` — старая версия для GitHub Pages (на время переезда).
 
 ## Команды
 
     npm ci
-    npm run dev        # локально: контент + vite
-    npm run build      # контент + проверка типов + сборка в dist/
-    npm run content    # только контент; node scripts/content.ts --check — только проверка
+    npm run api:local  # локальный API на PGlite + собранный сайт: http://localhost:4174
+    npm run dev        # vite (проксирует /api на api:local)
+    npm run build      # контент в базу (если есть DATABASE_URL) + проверка типов + сборка в dist/
+    npm run content    # только проверка контента
 
 ## Новые главы
 
