@@ -4,16 +4,15 @@
  * через API-триггер (https://code.claude.com/docs/en/routines#add-an-api-trigger).
  * Это дополнение к ежечасной проверке, а не замена: если звонок не прошёл, глава всё равно выйдет по расписанию.
  *
- * Переменные Vercel (Production):
- *   LZ_FIRE_TOKEN — токен API-триггера задачи (Аня кладёт сама; без него звонков нет);
- *   LZ_FIRE_URL   — необязательно, Fire URL (по умолчанию — задача-звонок «Lernzimmer Trigger» trig_01DTSYdZeUGHBWujXD4w6TsL,
- *                 она запускает задачу проекта «Eingeschneit: следующая глава по выборам» trig_01U1nbswQNwsGdK6LzqwhyRF).
+ * Переменные Vercel (Production), без обеих звонков нет:
+ *   LZ_FIRE_URL   — Fire URL задачи с API-триггером (сейчас — задача-звонок «Lernzimmer Trigger», она запускает
+ *                   задачу проекта «Eingeschneit: следующая глава по выборам»: у задач проекта API-триггера нет);
+ *   LZ_FIRE_TOKEN — её токен (Аня кладёт сама).
  */
 import type { Query } from "./db.js"
 import { storyCode, type Chosen, type StoryChoice } from "./choices.js"
 
 const SERIES = "Eingeschneit"
-const DEFAULT_URL = "https://api.anthropic.com/v1/claude_code/routines/trig_01DTSYdZeUGHBWujXD4w6TsL/fire"
 const RETRY_MIN = 15 // если звонок не прошёл — повторить не раньше чем через столько минут
 
 export interface FireResult { fired: boolean; key?: string; status?: number; error?: string }
@@ -21,8 +20,8 @@ export interface FireResult { fired: boolean; key?: string; status?: number; err
 /** Вызывается после записи документа 'read'. Звонит один раз на каждый новый сюжетный выбор. */
 export async function notifyStoryChoice(q: Query, userId: string, read: unknown,
   fire: (url: string, token: string, text: string) => Promise<number> = fireRoutine): Promise<FireResult> {
-  const token = process.env.LZ_FIRE_TOKEN
-  if (!token) return { fired: false }
+  const token = process.env.LZ_FIRE_TOKEN, url = process.env.LZ_FIRE_URL
+  if (!token || !url) return { fired: false }
   const ch = (read as { ch?: Record<string, Chosen> } | null)?.ch
   if (!ch || !Object.keys(ch).length) return { fired: false }
   // выборы для автопилота — только Анины (владелец приложения, как в коннекторе)
@@ -44,7 +43,7 @@ export async function notifyStoryChoice(q: Query, userId: string, read: unknown,
   if (!claimed[0]) return { fired: false, key }
   const text = `Аня сделала сюжетный выбор в приложении: ${code}. Проверь выборы и, если всё сходится, напиши и опубликуй следующую главу по обычным шагам.`
   let status = 0, error: string | undefined
-  try { status = await fire(process.env.LZ_FIRE_URL || DEFAULT_URL, token, text) } catch (e) { error = String(e) }
+  try { status = await fire(url, token, text) } catch (e) { error = String(e) }
   const ok = status >= 200 && status < 300
   await q("UPDATE lz_notify SET ok = $2, status = $3 WHERE key = $1", [key, ok, status || null])
   return { fired: ok, key, status, error }

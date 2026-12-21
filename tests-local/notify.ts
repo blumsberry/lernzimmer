@@ -17,6 +17,7 @@ const read = (fin: string) => ({ ch: { schnee02: { c1: "b", c5: fin } } })
 const check = (name: string, ok: boolean) => { console.log(ok ? "ok  " : "FAIL", name); if (!ok) process.exitCode = 1 }
 
 delete process.env.LZ_FIRE_TOKEN
+process.env.LZ_FIRE_URL = "http://fire.test/fire"
 check("без токена — тишина", !(await notifyStoryChoice(q, owner, read("a"), fire)).fired && fires.length === 0)
 process.env.LZ_FIRE_TOKEN = "t"
 check("сюжетный выбор — звонок", (await notifyStoryChoice(q, owner, read("a"), fire)).fired && fires.length === 1)
