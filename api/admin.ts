@@ -5,6 +5,7 @@
  * По публичному адресу сайта отвечает 404.
  */
 import { db } from "./_lib/db.js"
+import { storyCode, type StoryChoice } from "./_lib/choices.js"
 import { fail, json } from "./_lib/http.js"
 
 function allowed(request: Request): boolean {
@@ -44,14 +45,12 @@ export default {
       user: { id: uid, name },
       texts: texts.map(t => {
         const mine = Object.fromEntries(list.filter(r => r.user_id === uid && r.text_id === t.id).map(r => [r.choice_id, r.option]))
-        const choices = (t.choices ?? []) as { id: string; final: boolean; opts: { k: string; de: string; ru: string }[] }[]
-        const fin = choices.find(c => c.final)
-        const small = choices.filter(c => !c.final).map(c => mine[c.id] ?? "?").join("")
-        const code = `${t.series} ${t.num} → ${fin && mine[fin.id] ? mine[fin.id]!.toUpperCase() : "?"}${small ? " · " + small : ""}`
+        const choices = (t.choices ?? []) as StoryChoice[]
+        const { code, finished } = storyCode(t.series, t.num, choices, mine)
         return {
           id: t.id, code,
           chosen: choices.filter(c => mine[c.id]).map(c => ({ id: c.id, final: c.final, k: mine[c.id], de: c.opts.find(o => o.k === mine[c.id])?.de ?? "" })),
-          finished: !!(fin && mine[fin.id]),
+          finished,
         }
       }).filter(t => t.chosen.length),
     }))

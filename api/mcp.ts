@@ -6,6 +6,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js"
 import { z } from "zod"
 import { db, type Query } from "./_lib/db.js"
+import { storyCode, type StoryChoice } from "./_lib/choices.js"
 import { checkText, ContentError, glossProblems, parseExSrc, parseGloss, parseTextSrc, toLines, type ParsedText } from "./_lib/format.js"
 import { challenge, originOf, userForToken, type TokenUser } from "./_lib/oauth.js"
 import { bumpVersion, currentGloss, rebuildGloss, versionLabel, writeText } from "./_lib/store.js"
@@ -196,13 +197,12 @@ function buildServer(q: Query, user: TokenUser, origin: string): McpServer {
                            WHERE data ? 'choices' AND ($1::text IS NULL OR id = $1) ORDER BY pos, (meta->>'num')::int`, [id ?? null])
     const out = texts.map(t => {
       const mine = ch[String(t.id)] ?? {}
-      const choices = (t.choices ?? []) as { id: string; q: string; final: boolean; opts: { k: string; de: string; ru: string }[] }[]
-      const fin = choices.find(c => c.final)
-      const small = choices.filter(c => !c.final).map(c => mine[c.id] ?? "?").join("")
+      const choices = (t.choices ?? []) as StoryChoice[]
+      const { code, finished } = storyCode(t.series, t.num, choices, mine)
       return {
         id: t.id,
-        code: `${t.series} ${t.num} → ${fin && mine[fin.id] ? mine[fin.id]!.toUpperCase() : "?"}${small ? " · " + small : ""}`,
-        finished: !!(fin && mine[fin.id]),
+        code,
+        finished,
         choices: choices.map(c => ({ id: c.id, final: c.final, question: c.q, chosen: mine[c.id] ?? null, option: c.opts.find(o => o.k === mine[c.id])?.de ?? null })),
       }
     })

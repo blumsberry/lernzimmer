@@ -91,3 +91,14 @@ CREATE TABLE IF NOT EXISTS lz_oauth (
   challenge    text,
   expires      timestamptz NOT NULL
 );
+-- ;
+-- 21.12.2026: звонок автопилоту Claude после сюжетного выбора (api/_lib/notify.ts): по записи на выбор
+CREATE TABLE IF NOT EXISTS lz_notify (
+  key     text PRIMARY KEY,           -- <id главы>:<буква сюжетного выбора>
+  user_id uuid,
+  code    text,                       -- «Eingeschneit 2 → B · bb»
+  ok      boolean,                    -- звонок принят
+  status  integer,                    -- HTTP-ответ
+  tries   integer NOT NULL DEFAULT 1,
+  at      timestamptz NOT NULL DEFAULT now()
+);

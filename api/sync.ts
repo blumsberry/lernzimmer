@@ -7,6 +7,7 @@
  */
 import { db } from "./_lib/db.js"
 import { fail, json, readJson, userFrom } from "./_lib/http.js"
+import { notifyStoryChoice } from "./_lib/notify.js"
 
 export const SYNC_KEYS = ["read", "vprog", "vset", "drills", "words"] as const
 
@@ -44,6 +45,11 @@ export default {
         const ins = await q("INSERT INTO lz_progress (user_id, key, data) VALUES ($1, $2, $3::jsonb) ON CONFLICT DO NOTHING RETURNING rev", [user.id, p.key, data])
         if (ins[0]) applied[p.key] = Number(ins[0].rev)
       }
+    }
+    // новый сюжетный выбор в Eingeschneit → один звонок автопилоту Claude (если настроен LZ_FIRE_TOKEN)
+    const read = applied.read ? body.push?.find(p => p.key === "read") : undefined
+    if (read) {
+      try { await notifyStoryChoice(q, user.id, read.data) } catch (e) { console.error("notify", e) }
     }
     const revs = body.revs ?? {}
     const skip = new Set([...Object.keys(applied), ...conflicts.map(c => c.key)])
