@@ -102,3 +102,10 @@ CREATE TABLE IF NOT EXISTS lz_notify (
   tries   integer NOT NULL DEFAULT 1,
   at      timestamptz NOT NULL DEFAULT now()
 );
+-- ;
+-- 21.12.2026: настройки владелицы, которые задаются из приложения (⚙️ → Автопилот): fire_url, fire_token
+CREATE TABLE IF NOT EXISTS lz_settings (
+  key        text PRIMARY KEY,
+  value      text NOT NULL,
+  updated_at timestamptz NOT NULL DEFAULT now()
+);

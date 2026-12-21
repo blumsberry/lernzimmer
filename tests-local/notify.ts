@@ -31,4 +31,13 @@ check("через 15+ минут — повтор", (await notifyStoryChoice(q, 
 await q("UPDATE lz_notify SET at = now() - interval '20 minutes' WHERE key = 'schnee02:b'")
 check("после удачного — больше не звоним", !(await notifyStoryChoice(q, owner, read("b"), fire)).fired && fires.length === 3)
 check("выбор в старой главе — тишина", !(await notifyStoryChoice(q, owner, { ch: { schnee01: { c9: "a" } } }, fire)).fired && fires.length === 3)
+// настройки из приложения важнее переменных Vercel
+const { fireConfig } = await import("../api/_lib/notify.ts")
+await q("INSERT INTO lz_settings (key, value) VALUES ('fire_url', 'https://api.anthropic.com/v1/claude_code/routines/trig_APPAPPAPPAPP/fire'), ('fire_token', 'sk-ant-app')")
+const cfg = await fireConfig(q)
+check("адрес и токен из приложения", cfg.url!.includes("APPAPP") && cfg.token === "sk-ant-app" && cfg.from.url === "app")
+delete process.env.LZ_FIRE_TOKEN; delete process.env.LZ_FIRE_URL
+let got = ""
+await notifyStoryChoice(q, owner, read("c"), async (u, t) => { got = u + " " + t; return 200 })
+check("звонок по настройкам из приложения", got.includes("APPAPP") && got.endsWith("sk-ant-app"))
 console.log(fires.at(-1))

@@ -83,7 +83,7 @@ function saveMeta() {
 }
 
 /* ---------- запросы ---------- */
-async function api<T>(path: string, body?: unknown, key = sync.key): Promise<T> {
+export async function api<T>(path: string, body?: unknown, key = sync.key): Promise<T> {
   const res = await fetch(path, {
     method: body === undefined ? "GET" : "POST",
     headers: { "Content-Type": "application/json", ...(key ? { Authorization: "Bearer " + key } : {}) },
@@ -91,7 +91,7 @@ async function api<T>(path: string, body?: unknown, key = sync.key): Promise<T> 
     signal: AbortSignal.timeout(20000),
   })
   if (res.status === 401) throw new Error("key")
-  if (!res.ok) throw new Error("http " + res.status)
+  if (!res.ok) throw new Error((await res.json().catch(() => null) as { error?: string } | null)?.error ?? "http " + res.status)
   return (await res.json()) as T
 }
 
