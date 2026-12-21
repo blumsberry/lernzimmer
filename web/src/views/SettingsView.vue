@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue"
 import Mascot from "@/components/Mascot.vue"
-import AutopilotCard from "@/components/AutopilotCard.vue"
 import SyncCard from "@/components/SyncCard.vue"
 import { backupObj, decodeBackup, downloadBackup, encodeBackup, restore } from "@/lib/backup"
 import { META } from "@/lib/content"
@@ -52,7 +51,6 @@ function pasteCode() {
   <h2>⚙️ Настройки</h2>
 
   <SyncCard />
-  <AutopilotCard />
 
   <div class="card">
     <h3>🎨 Оформление</h3>

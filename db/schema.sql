@@ -92,20 +92,7 @@ CREATE TABLE IF NOT EXISTS lz_oauth (
   expires      timestamptz NOT NULL
 );
 -- ;
--- 21.12.2026: звонок автопилоту Claude после сюжетного выбора (api/_lib/notify.ts): по записи на выбор
-CREATE TABLE IF NOT EXISTS lz_notify (
-  key     text PRIMARY KEY,           -- <id главы>:<буква сюжетного выбора>
-  user_id uuid,
-  code    text,                       -- «Eingeschneit 2 → B · bb»
-  ok      boolean,                    -- звонок принят
-  status  integer,                    -- HTTP-ответ
-  tries   integer NOT NULL DEFAULT 1,
-  at      timestamptz NOT NULL DEFAULT now()
-);
+-- 21.12.2026: звонок автопилоту из приложения попробовали и убрали (задачам проекта нельзя добавить API-триггер)
+DROP TABLE IF EXISTS lz_notify;
 -- ;
--- 21.12.2026: настройки владелицы, которые задаются из приложения (⚙️ → Автопилот): fire_url, fire_token
-CREATE TABLE IF NOT EXISTS lz_settings (
-  key        text PRIMARY KEY,
-  value      text NOT NULL,
-  updated_at timestamptz NOT NULL DEFAULT now()
-);
+DROP TABLE IF EXISTS lz_settings;
