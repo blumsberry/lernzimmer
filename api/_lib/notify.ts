@@ -6,13 +6,14 @@
  *
  * Переменные Vercel (Production):
  *   LZ_FIRE_TOKEN — токен API-триггера задачи (Аня кладёт сама; без него звонков нет);
- *   LZ_FIRE_URL   — необязательно, Fire URL задачи (по умолчанию — задача trig_01U1nbswQNwsGdK6LzqwhyRF).
+ *   LZ_FIRE_URL   — необязательно, Fire URL (по умолчанию — задача-звонок «Lernzimmer Trigger» trig_01DTSYdZeUGHBWujXD4w6TsL,
+ *                 она запускает задачу проекта «Eingeschneit: следующая глава по выборам» trig_01U1nbswQNwsGdK6LzqwhyRF).
  */
 import type { Query } from "./db.js"
 import { storyCode, type Chosen, type StoryChoice } from "./choices.js"
 
 const SERIES = "Eingeschneit"
-const DEFAULT_URL = "https://api.anthropic.com/v1/claude_code/routines/trig_01U1nbswQNwsGdK6LzqwhyRF/fire"
+const DEFAULT_URL = "https://api.anthropic.com/v1/claude_code/routines/trig_01DTSYdZeUGHBWujXD4w6TsL/fire"
 const RETRY_MIN = 15 // если звонок не прошёл — повторить не раньше чем через столько минут
 
 export interface FireResult { fired: boolean; key?: string; status?: number; error?: string }
